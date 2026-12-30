@@ -124,7 +124,8 @@ python scripts/verify_release.py                      # 发布闸门，约 1 分
 ```
 circuit-tutor-skill/
 ├── README.md
-├── LICENSE
+├── LICENSE                  代码与文档：MIT
+├── NOTICE.md                课程内容与教材图片的版权说明
 ├── docs/
 │   ├── design.md            实现逻辑：数据模型、状态机、索引协议、模块职责
 │   ├── optimization.md      时延优化：基线、方法与来源、落地、实测数据
@@ -411,4 +412,4 @@ section_tracking_initialized → session_start → question_shown
 
 代码与文档采用 [MIT License](LICENSE)。
 
-教材正文改写内容与教材插图（`references/` 下标明来源者）版权归原作者与出版社所有，本项目仅在**教学研究**范围内引用，不在 MIT 许可覆盖范围内。
+教材正文改写内容与教材插图（`skill/references/` 下的章节源与 `textbook_images/`）版权归原作者与出版社所有，仅用于教学研究，**不在 MIT 许可覆盖范围内**——详见 [NOTICE.md](NOTICE.md)。

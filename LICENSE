@@ -19,18 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
---------------------------------------------------------------------------------
-NOTE ON COURSE CONTENT
-
-This license covers the source code, scripts and documentation of this
-repository. The textbook-derived teaching content and textbook figures under
-`skill/references/` (notably `references/第一章.md` ... `references/第四章.md`
-and `references/textbook_images/`) are rewritten/derived from:
-
-    俎云霄 编著，《电路分析基础（第四版）》，北京邮电大学出版社
-
-Copyright of those materials remains with the original author and the publisher.
-They are included here for teaching and research purposes only, and are NOT
-covered by the MIT license above. Do not redistribute or use them commercially
-without permission.
