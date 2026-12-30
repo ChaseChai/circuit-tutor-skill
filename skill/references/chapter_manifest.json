@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "curriculum": "电路分析基础（第四版）",
+  "chapters": {
+    "1": {
+      "title": "第一章 电路的基本概念和基本定律",
+      "source": "references/第一章.md",
+      "index": "scripts/chapter_index_01.json",
+      "action_prefix": "KP-1-",
+      "supports_images": true,
+      "supports_textbook_examples": true
+    },
+    "2": {
+      "title": "第二章 电阻电路的基本分析方法",
+      "source": "references/第二章.md",
+      "index": "scripts/chapter_index_02.json",
+      "action_prefix": "KP-2-",
+      "supports_images": true,
+      "supports_textbook_examples": true,
+      "optional_empty_sections": ["2.6", "2.7", "2.8", "2.9"]
+    },
+    "3": {
+      "title": "第三章 电路的基本定理",
+      "source": "references/第三章.md",
+      "index": "scripts/chapter_index_03.json",
+      "action_prefix": "KP-3-",
+      "supports_images": true,
+      "supports_textbook_examples": true,
+      "optional_empty_sections": ["3.6", "3.7", "3.8", "3.9"]
+    },
+    "4": {
+      "title": "第四章 一阶电路（对应教材第5章）",
+      "source": "references/第四章.md",
+      "index": "scripts/chapter_index_04.json",
+      "action_prefix": "KP-4-",
+      "supports_images": true,
+      "supports_textbook_examples": true
+    }
+  }
+}

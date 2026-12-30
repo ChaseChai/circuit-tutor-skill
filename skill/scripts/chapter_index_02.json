@@ -1,0 +1,1457 @@
+{
+  "schema_version": 3,
+  "chapter": 2,
+  "chapter_title": "第二章 电阻电路的基本分析方法",
+  "source": "references/第二章.md",
+  "source_sha256": "c1dfea850ca972545e7e63bdd11461d1e95ee902fa86af4fcc81624205d35d2c",
+  "source_line_count": 1439,
+  "line_numbers_are_1_based_inclusive": true,
+  "source_is_unique_fact_source": true,
+  "runtime_source_mutation": false,
+  "runtime_index_rebuild": false,
+  "capabilities": {
+    "supports_images": true,
+    "supports_textbook_examples": true
+  },
+  "sections": {
+    "2.1": {
+      "title": "图论的初步知识",
+      "range": [
+        22,
+        216
+      ],
+      "microsteps": {
+        "1": [
+          31,
+          68
+        ],
+        "2": [
+          69,
+          106
+        ],
+        "3": [
+          107,
+          146
+        ],
+        "4": [
+          147,
+          180
+        ],
+        "5": [
+          181,
+          212
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 55,
+          "range": [
+            55,
+            67
+          ]
+        },
+        {
+          "marker_line": 93,
+          "range": [
+            93,
+            105
+          ]
+        },
+        {
+          "marker_line": 133,
+          "range": [
+            133,
+            145
+          ]
+        },
+        {
+          "marker_line": 167,
+          "range": [
+            167,
+            179
+          ]
+        },
+        {
+          "marker_line": 199,
+          "range": [
+            199,
+            211
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/tu2-2.png",
+        "references/textbook_images/tu2-3.png",
+        "references/textbook_images/tu2-4.png",
+        "references/textbook_images/tu2-5.png",
+        "references/textbook_images/tu2-6.png",
+        "references/textbook_images/tu2-7.png",
+        "references/textbook_images/tu2-8.png"
+      ]
+    },
+    "2.2": {
+      "title": "支路电流法",
+      "range": [
+        217,
+        449
+      ],
+      "microsteps": {
+        "1": [
+          225,
+          252
+        ],
+        "2": [
+          253,
+          288
+        ],
+        "3": [
+          289,
+          316
+        ],
+        "4": [
+          317,
+          340
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 239,
+          "range": [
+            239,
+            251
+          ]
+        },
+        {
+          "marker_line": 275,
+          "range": [
+            275,
+            287
+          ]
+        },
+        {
+          "marker_line": 303,
+          "range": [
+            303,
+            315
+          ]
+        },
+        {
+          "marker_line": 327,
+          "range": [
+            327,
+            339
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 399,
+          "range": [
+            399,
+            411
+          ]
+        },
+        {
+          "marker_line": 415,
+          "range": [
+            415,
+            427
+          ]
+        },
+        {
+          "marker_line": 431,
+          "range": [
+            431,
+            443
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 2-1：列出图 2-10 所示电路的支路电流方程",
+          "range": [
+            380,
+            449
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            395,
+            449
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ch02_2_1.png",
+        "references/textbook_images/ex_2_1.png"
+      ]
+    },
+    "2.3": {
+      "title": "完备的独立电路变量",
+      "range": [
+        450,
+        544
+      ],
+      "microsteps": {
+        "1": [
+          457,
+          484
+        ],
+        "2": [
+          485,
+          512
+        ],
+        "3": [
+          513,
+          540
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 471,
+          "range": [
+            471,
+            483
+          ]
+        },
+        {
+          "marker_line": 499,
+          "range": [
+            499,
+            511
+          ]
+        },
+        {
+          "marker_line": 527,
+          "range": [
+            527,
+            539
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "2.4": {
+      "title": "节点电压法",
+      "range": [
+        545,
+        1093
+      ],
+      "microsteps": {
+        "1": [
+          552,
+          583
+        ],
+        "2": [
+          584,
+          611
+        ],
+        "3": [
+          612,
+          639
+        ],
+        "4": [
+          640,
+          663
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 570,
+          "range": [
+            570,
+            582
+          ]
+        },
+        {
+          "marker_line": 598,
+          "range": [
+            598,
+            610
+          ]
+        },
+        {
+          "marker_line": 626,
+          "range": [
+            626,
+            638
+          ]
+        },
+        {
+          "marker_line": 650,
+          "range": [
+            650,
+            662
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 731,
+          "range": [
+            731,
+            743
+          ]
+        },
+        {
+          "marker_line": 747,
+          "range": [
+            747,
+            759
+          ]
+        },
+        {
+          "marker_line": 763,
+          "range": [
+            763,
+            775
+          ]
+        },
+        {
+          "marker_line": 779,
+          "range": [
+            779,
+            791
+          ]
+        },
+        {
+          "marker_line": 829,
+          "range": [
+            829,
+            841
+          ]
+        },
+        {
+          "marker_line": 845,
+          "range": [
+            845,
+            857
+          ]
+        },
+        {
+          "marker_line": 861,
+          "range": [
+            861,
+            873
+          ]
+        },
+        {
+          "marker_line": 877,
+          "range": [
+            877,
+            889
+          ]
+        },
+        {
+          "marker_line": 923,
+          "range": [
+            923,
+            935
+          ]
+        },
+        {
+          "marker_line": 939,
+          "range": [
+            939,
+            951
+          ]
+        },
+        {
+          "marker_line": 955,
+          "range": [
+            955,
+            967
+          ]
+        },
+        {
+          "marker_line": 971,
+          "range": [
+            971,
+            983
+          ]
+        },
+        {
+          "marker_line": 1025,
+          "range": [
+            1025,
+            1037
+          ]
+        },
+        {
+          "marker_line": 1041,
+          "range": [
+            1041,
+            1053
+          ]
+        },
+        {
+          "marker_line": 1057,
+          "range": [
+            1057,
+            1069
+          ]
+        },
+        {
+          "marker_line": 1073,
+          "range": [
+            1073,
+            1085
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 2-2：列出图 2-14(a) 所示电路的节点电压方程",
+          "range": [
+            705,
+            712
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            729,
+            796
+          ]
+        },
+        {
+          "title": "例题 2-3：列出图 2-15 所示电路的节点电压方程",
+          "range": [
+            797,
+            804
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            827,
+            894
+          ]
+        },
+        {
+          "title": "例题 2-4：列出图 2-16 所示电路的节点电压方程",
+          "range": [
+            895,
+            902
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            921,
+            988
+          ]
+        },
+        {
+          "title": "例题 2-5：列出图 2-17 所示电路的节点电压方程",
+          "range": [
+            989,
+            996
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1023,
+            1090
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ch02_4_1.png",
+        "references/textbook_images/ex_2_2.png",
+        "references/textbook_images/ex_2_3.png",
+        "references/textbook_images/ex_2_4.png",
+        "references/textbook_images/ex_2_5.png"
+      ]
+    },
+    "2.5": {
+      "title": "网孔电流法",
+      "range": [
+        1094,
+        1415
+      ],
+      "microsteps": {
+        "1": [
+          1102,
+          1129
+        ],
+        "2": [
+          1130,
+          1153
+        ],
+        "3": [
+          1154,
+          1181
+        ],
+        "4": [
+          1182,
+          1205
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1116,
+          "range": [
+            1116,
+            1128
+          ]
+        },
+        {
+          "marker_line": 1140,
+          "range": [
+            1140,
+            1152
+          ]
+        },
+        {
+          "marker_line": 1168,
+          "range": [
+            1168,
+            1180
+          ]
+        },
+        {
+          "marker_line": 1192,
+          "range": [
+            1192,
+            1204
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 1256,
+          "range": [
+            1256,
+            1268
+          ]
+        },
+        {
+          "marker_line": 1272,
+          "range": [
+            1272,
+            1284
+          ]
+        },
+        {
+          "marker_line": 1288,
+          "range": [
+            1288,
+            1300
+          ]
+        },
+        {
+          "marker_line": 1362,
+          "range": [
+            1362,
+            1374
+          ]
+        },
+        {
+          "marker_line": 1378,
+          "range": [
+            1378,
+            1390
+          ]
+        },
+        {
+          "marker_line": 1394,
+          "range": [
+            1394,
+            1406
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 2-6：求图 2-19(a) 所示电路中的支路电流 i1、i2 和 i3",
+          "range": [
+            1206,
+            1213
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1254,
+            1305
+          ]
+        },
+        {
+          "title": "例题 2-7：按指定的网孔绕行方向列出图 2-20(a) 所示电路的网孔电流方程",
+          "range": [
+            1306,
+            1313
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1360,
+            1411
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex2_6.png",
+        "references/textbook_images/ex2_7.png"
+      ]
+    },
+    "2.6": {
+      "title": "回路电流法",
+      "range": [
+        1416,
+        1417
+      ],
+      "microsteps": {},
+      "fixed_question_blocks": [],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "2.7": {
+      "title": "运算放大器及其外部特性",
+      "range": [
+        1418,
+        1419
+      ],
+      "microsteps": {},
+      "fixed_question_blocks": [],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "2.8": {
+      "title": "含理想运算放大器的电阻电路分析",
+      "range": [
+        1420,
+        1421
+      ],
+      "microsteps": {},
+      "fixed_question_blocks": [],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "2.9": {
+      "title": "工程应用：比较器、ADC 与 DAC",
+      "range": [
+        1422,
+        1423
+      ],
+      "microsteps": {},
+      "fixed_question_blocks": [],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    }
+  },
+  "heading_outline": [
+    {
+      "title": "《电路分析基础（第四版）》第二章教学提示词",
+      "level": 1,
+      "range": [
+        1,
+        19
+      ]
+    },
+    {
+      "title": "最高准则：完全按本章脚本执行",
+      "level": 2,
+      "range": [
+        3,
+        8
+      ]
+    },
+    {
+      "title": "一、本章学习目标",
+      "level": 2,
+      "range": [
+        9,
+        19
+      ]
+    },
+    {
+      "title": "第二章各节教学脚本",
+      "level": 1,
+      "range": [
+        20,
+        1439
+      ]
+    },
+    {
+      "title": "2.1 图论的初步知识",
+      "level": 2,
+      "range": [
+        22,
+        216
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        24,
+        30
+      ]
+    },
+    {
+      "title": "微步1：图、节点、支路与有向/无向图",
+      "level": 3,
+      "range": [
+        31,
+        68
+      ]
+    },
+    {
+      "title": "微步2：连通图、非连通图与子图",
+      "level": 3,
+      "range": [
+        69,
+        106
+      ]
+    },
+    {
+      "title": "微步3：路径、回路与树、树支与连支",
+      "level": 3,
+      "range": [
+        107,
+        146
+      ]
+    },
+    {
+      "title": "微步4：割集与基本割集",
+      "level": 3,
+      "range": [
+        147,
+        180
+      ]
+    },
+    {
+      "title": "微步5：基本回路与拓扑分析用途",
+      "level": 3,
+      "range": [
+        181,
+        212
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        213,
+        216
+      ]
+    },
+    {
+      "title": "2.2 支路电流法",
+      "level": 2,
+      "range": [
+        217,
+        449
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        219,
+        224
+      ]
+    },
+    {
+      "title": "微步1：独立 KCL、KVL 方程数与 2b 法",
+      "level": 3,
+      "range": [
+        225,
+        252
+      ]
+    },
+    {
+      "title": "微步2：支路电流法的未知量与列式",
+      "level": 3,
+      "range": [
+        253,
+        288
+      ]
+    },
+    {
+      "title": "微步3：含理想电流源的支路电流法",
+      "level": 3,
+      "range": [
+        289,
+        316
+      ]
+    },
+    {
+      "title": "微步4：支路电压法",
+      "level": 3,
+      "range": [
+        317,
+        340
+      ]
+    },
+    {
+      "title": "2.2 讲解题：列出图 2-9(a) 所示电路的支路电流方程",
+      "level": 3,
+      "range": [
+        341,
+        379
+      ]
+    },
+    {
+      "title": "例题 2-1：列出图 2-10 所示电路的支路电流方程",
+      "level": 3,
+      "range": [
+        380,
+        449
+      ]
+    },
+    {
+      "title": "分步提问规则",
+      "level": 4,
+      "range": [
+        388,
+        394
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        395,
+        449
+      ]
+    },
+    {
+      "title": "小问1：列出图 2-10 对节点 1、2、3 的 KCL 方程",
+      "level": 5,
+      "range": [
+        399,
+        414
+      ]
+    },
+    {
+      "title": "小问2：列出图 2-10 按图示绕行方向对网孔 1、2 的 KVL 方程",
+      "level": 5,
+      "range": [
+        415,
+        430
+      ]
+    },
+    {
+      "title": "小问3：判断理想电流源支路中的已知量和未知量",
+      "level": 5,
+      "range": [
+        431,
+        449
+      ]
+    },
+    {
+      "title": "2.3 完备的独立电路变量",
+      "level": 2,
+      "range": [
+        450,
+        544
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        452,
+        456
+      ]
+    },
+    {
+      "title": "微步1：完备性与独立性",
+      "level": 3,
+      "range": [
+        457,
+        484
+      ]
+    },
+    {
+      "title": "微步2：连支电流与网孔电流",
+      "level": 3,
+      "range": [
+        485,
+        512
+      ]
+    },
+    {
+      "title": "微步3：树支电压与节点电压",
+      "level": 3,
+      "range": [
+        513,
+        540
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        541,
+        544
+      ]
+    },
+    {
+      "title": "2.4 节点电压法",
+      "level": 2,
+      "range": [
+        545,
+        1093
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        547,
+        551
+      ]
+    },
+    {
+      "title": "微步1：节点电压法基本流程",
+      "level": 3,
+      "range": [
+        552,
+        583
+      ]
+    },
+    {
+      "title": "微步2：自电导、互电导与电流源项",
+      "level": 3,
+      "range": [
+        584,
+        611
+      ]
+    },
+    {
+      "title": "微步3：理想电压源与特殊节点处理",
+      "level": 3,
+      "range": [
+        612,
+        639
+      ]
+    },
+    {
+      "title": "微步4：电流源串联电阻与受控源处理",
+      "level": 3,
+      "range": [
+        640,
+        663
+      ]
+    },
+    {
+      "title": "2.4 节末讲解题：图 2-13 节点电压方程的直观列写",
+      "level": 3,
+      "range": [
+        664,
+        704
+      ]
+    },
+    {
+      "title": "例题 2-2：列出图 2-14(a) 所示电路的节点电压方程",
+      "level": 3,
+      "range": [
+        705,
+        712
+      ]
+    },
+    {
+      "title": "分步提问规则",
+      "level": 3,
+      "range": [
+        713,
+        716
+      ]
+    },
+    {
+      "title": "教材答案（仅供当前小问作答后核对）",
+      "level": 3,
+      "range": [
+        717,
+        796
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        729,
+        796
+      ]
+    },
+    {
+      "title": "小问1：源变换与参考节点",
+      "level": 5,
+      "range": [
+        731,
+        746
+      ]
+    },
+    {
+      "title": "小问2：节点 1 注入电流项",
+      "level": 5,
+      "range": [
+        747,
+        762
+      ]
+    },
+    {
+      "title": "小问3：节点 1 的系数",
+      "level": 5,
+      "range": [
+        763,
+        778
+      ]
+    },
+    {
+      "title": "小问4：节点 2 方程",
+      "level": 5,
+      "range": [
+        779,
+        796
+      ]
+    },
+    {
+      "title": "例题 2-3：列出图 2-15 所示电路的节点电压方程",
+      "level": 3,
+      "range": [
+        797,
+        804
+      ]
+    },
+    {
+      "title": "分步提问规则",
+      "level": 3,
+      "range": [
+        805,
+        808
+      ]
+    },
+    {
+      "title": "教材答案（仅供当前小问作答后核对）",
+      "level": 3,
+      "range": [
+        809,
+        894
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        827,
+        894
+      ]
+    },
+    {
+      "title": "小问1：理想电压源支路的处理",
+      "level": 5,
+      "range": [
+        829,
+        844
+      ]
+    },
+    {
+      "title": "小问2：节点 1 的 KCL 方程",
+      "level": 5,
+      "range": [
+        845,
+        860
+      ]
+    },
+    {
+      "title": "小问3：节点 2 的 KCL 方程",
+      "level": 5,
+      "range": [
+        861,
+        876
+      ]
+    },
+    {
+      "title": "小问4：节点 3 的方程与约束",
+      "level": 5,
+      "range": [
+        877,
+        894
+      ]
+    },
+    {
+      "title": "例题 2-4：列出图 2-16 所示电路的节点电压方程",
+      "level": 3,
+      "range": [
+        895,
+        902
+      ]
+    },
+    {
+      "title": "分步提问规则",
+      "level": 3,
+      "range": [
+        903,
+        906
+      ]
+    },
+    {
+      "title": "教材答案（仅供当前小问作答后核对）",
+      "level": 3,
+      "range": [
+        907,
+        988
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        921,
+        988
+      ]
+    },
+    {
+      "title": "小问1：参考节点与已知节点电压",
+      "level": 5,
+      "range": [
+        923,
+        938
+      ]
+    },
+    {
+      "title": "小问2：节点 2 方程",
+      "level": 5,
+      "range": [
+        939,
+        954
+      ]
+    },
+    {
+      "title": "小问3：节点 3 方程",
+      "level": 5,
+      "range": [
+        955,
+        970
+      ]
+    },
+    {
+      "title": "小问4：求解节点电压",
+      "level": 5,
+      "range": [
+        971,
+        988
+      ]
+    },
+    {
+      "title": "例题 2-5：列出图 2-17 所示电路的节点电压方程",
+      "level": 3,
+      "range": [
+        989,
+        996
+      ]
+    },
+    {
+      "title": "分步提问规则",
+      "level": 3,
+      "range": [
+        997,
+        1000
+      ]
+    },
+    {
+      "title": "教材答案（仅供当前小问作答后核对）",
+      "level": 3,
+      "range": [
+        1001,
+        1090
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        1023,
+        1090
+      ]
+    },
+    {
+      "title": "小问1：控制量 `u_2` 的表达式",
+      "level": 5,
+      "range": [
+        1025,
+        1040
+      ]
+    },
+    {
+      "title": "小问2：控制量 `u_5` 的表达式",
+      "level": 5,
+      "range": [
+        1041,
+        1056
+      ]
+    },
+    {
+      "title": "小问3：节点 1 方程",
+      "level": 5,
+      "range": [
+        1057,
+        1072
+      ]
+    },
+    {
+      "title": "小问4：节点 2 方程",
+      "level": 5,
+      "range": [
+        1073,
+        1090
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        1091,
+        1093
+      ]
+    },
+    {
+      "title": "2.5 网孔电流法",
+      "level": 2,
+      "range": [
+        1094,
+        1415
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1096,
+        1101
+      ]
+    },
+    {
+      "title": "微步1：网孔电流法基本流程",
+      "level": 3,
+      "range": [
+        1102,
+        1129
+      ]
+    },
+    {
+      "title": "微步2：自电阻、互电阻与电压源项",
+      "level": 3,
+      "range": [
+        1130,
+        1153
+      ]
+    },
+    {
+      "title": "微步3：理想电流源的特殊处理",
+      "level": 3,
+      "range": [
+        1154,
+        1181
+      ]
+    },
+    {
+      "title": "微步4：电压源并联电阻与受控源处理",
+      "level": 3,
+      "range": [
+        1182,
+        1205
+      ]
+    },
+    {
+      "title": "例题 2-6：求图 2-19(a) 所示电路中的支路电流 i1、i2 和 i3",
+      "level": 3,
+      "range": [
+        1206,
+        1213
+      ]
+    },
+    {
+      "title": "分步提问规则",
+      "level": 3,
+      "range": [
+        1214,
+        1217
+      ]
+    },
+    {
+      "title": "教材答案（仅供当前小问作答后核对）",
+      "level": 3,
+      "range": [
+        1218,
+        1305
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        1254,
+        1305
+      ]
+    },
+    {
+      "title": "小问1：电流源支路的等效变换",
+      "level": 5,
+      "range": [
+        1256,
+        1271
+      ]
+    },
+    {
+      "title": "小问2：网孔电流方程",
+      "level": 5,
+      "range": [
+        1272,
+        1287
+      ]
+    },
+    {
+      "title": "小问3：支路电流",
+      "level": 5,
+      "range": [
+        1288,
+        1305
+      ]
+    },
+    {
+      "title": "例题 2-7：按指定的网孔绕行方向列出图 2-20(a) 所示电路的网孔电流方程",
+      "level": 3,
+      "range": [
+        1306,
+        1313
+      ]
+    },
+    {
+      "title": "分步提问规则",
+      "level": 3,
+      "range": [
+        1314,
+        1317
+      ]
+    },
+    {
+      "title": "教材答案（仅供当前小问作答后核对）",
+      "level": 3,
+      "range": [
+        1318,
+        1411
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        1360,
+        1411
+      ]
+    },
+    {
+      "title": "小问1：公共支路电流源的处理",
+      "level": 5,
+      "range": [
+        1362,
+        1377
+      ]
+    },
+    {
+      "title": "小问2：两个网孔的 KVL 方程",
+      "level": 5,
+      "range": [
+        1378,
+        1393
+      ]
+    },
+    {
+      "title": "小问3：补充方程与最终形式",
+      "level": 5,
+      "range": [
+        1394,
+        1411
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        1412,
+        1415
+      ]
+    },
+    {
+      "title": "2.6 回路电流法",
+      "level": 2,
+      "range": [
+        1416,
+        1417
+      ]
+    },
+    {
+      "title": "2.7 运算放大器及其外部特性",
+      "level": 2,
+      "range": [
+        1418,
+        1419
+      ]
+    },
+    {
+      "title": "2.8 含理想运算放大器的电阻电路分析",
+      "level": 2,
+      "range": [
+        1420,
+        1421
+      ]
+    },
+    {
+      "title": "2.9 工程应用：比较器、ADC 与 DAC",
+      "level": 2,
+      "range": [
+        1422,
+        1423
+      ]
+    },
+    {
+      "title": "三、本章错误标签",
+      "level": 2,
+      "range": [
+        1424,
+        1434
+      ]
+    },
+    {
+      "title": "四、本章掌握度规则",
+      "level": 2,
+      "range": [
+        1435,
+        1439
+      ]
+    }
+  ],
+  "use_policy": [
+    "Verify source_sha256 before indexed reads; a mismatch is a release/runtime error and must not trigger runtime source or index mutation.",
+    "Use the smallest action-specific source range; never teach from index text.",
+    "Index generation is a release-time operation only; runtime teaching must not write this skill directory.",
+    "For a fixed question, read the full question block from the matching chapter source and copy its A-D options verbatim.",
+    "If mapping, range, or checksum validation fails, stop indexed teaching and locate the matching chapter source by heading."
+  ]
+}

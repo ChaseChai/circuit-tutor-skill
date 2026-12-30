@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Runtime student records (never publish)
+student_data/
+**/student_data/
+telemetry.jsonl
+events.jsonl
+
+# Release artefacts
+dist/
+*.zip
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

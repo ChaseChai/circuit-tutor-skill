@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "kind": "runtime_locator",
+  "derived_from": "chapter_index_04.json",
+  "chapter": 4,
+  "chapter_title": "第四章 一阶电路（对应教材第5章）",
+  "source": "references/第四章.md",
+  "source_sha256": "822cd080f0709ccac5751db3d372a37fb1d004208f029aed8aeaeca1156c438b",
+  "source_line_count": 2109,
+  "line_numbers_are_1_based_inclusive": true,
+  "capabilities": {
+    "supports_images": true,
+    "supports_textbook_examples": true
+  },
+  "special_ranges": {},
+  "diagnostic_items": {},
+  "prerequisite_calculus": {},
+  "note": "Locator only. Question text, options, answers and teaching facts must be read from the chapter source at the indexed range; full question blocks stay in chapter_index_0N.json for script-side resolution.",
+  "sections": {
+    "4.1": {
+      "title": "电容元件",
+      "range": [
+        22,
+        404
+      ],
+      "microsteps": {
+        "1": [
+          30,
+          59
+        ],
+        "2": [
+          60,
+          89
+        ],
+        "3": [
+          90,
+          121
+        ],
+        "4": [
+          122,
+          151
+        ],
+        "5": [
+          223,
+          260
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex_5_1.png",
+        "references/textbook_images/ex_5_2.png",
+        "references/textbook_images/ex_5_3.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-1：已知电压波形求电容电流、功率和储能",
+          "range": [
+            152,
+            222
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            168,
+            222
+          ]
+        },
+        {
+          "title": "例题 5-2：求 a、b 端的等效电容",
+          "range": [
+            261,
+            326
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            289,
+            326
+          ]
+        },
+        {
+          "title": "例题 5-3：求串联电容上的电压",
+          "range": [
+            327,
+            398
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            361,
+            398
+          ]
+        }
+      ]
+    },
+    "4.2": {
+      "title": "电感元件",
+      "range": [
+        405,
+        771
+      ],
+      "microsteps": {
+        "1": [
+          413,
+          438
+        ],
+        "2": [
+          439,
+          468
+        ],
+        "3": [
+          469,
+          500
+        ],
+        "4": [
+          501,
+          530
+        ],
+        "5": [
+          607,
+          653
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex_5_4.png",
+        "references/textbook_images/ex_5_5.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-4：已知电感电流求电压与储能",
+          "range": [
+            531,
+            606
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            569,
+            606
+          ]
+        },
+        {
+          "title": "例题 5-5：求图示电感网络 a、b 端的等效电感",
+          "range": [
+            654,
+            707
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            670,
+            707
+          ]
+        },
+        {
+          "title": "例题 5-6：将含电容、电感的网络化为最简形式",
+          "range": [
+            708,
+            765
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            728,
+            765
+          ]
+        }
+      ]
+    },
+    "4.3": {
+      "title": "换路定则及初始值的确定",
+      "range": [
+        772,
+        1028
+      ],
+      "microsteps": {
+        "1": [
+          780,
+          799
+        ],
+        "2": [
+          800,
+          825
+        ],
+        "3": [
+          826,
+          845
+        ],
+        "4": [
+          846,
+          865
+        ],
+        "5": [
+          866,
+          885
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex_5_6.png",
+        "references/textbook_images/ex_5_7.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-7：求换路后各电量的初始值",
+          "range": [
+            886,
+            949
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            912,
+            949
+          ]
+        },
+        {
+          "title": "例题 5-8：求含电容、电感电路中各量的初始值及变化率",
+          "range": [
+            950,
+            1022
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            984,
+            1022
+          ]
+        }
+      ]
+    },
+    "4.4": {
+      "title": "一阶电路的零输入响应",
+      "range": [
+        1029,
+        1391
+      ],
+      "microsteps": {
+        "1": [
+          1037,
+          1056
+        ],
+        "2": [
+          1057,
+          1108
+        ],
+        "3": [
+          1109,
+          1172
+        ],
+        "4": [
+          1173,
+          1194
+        ],
+        "5": [
+          1195,
+          1277
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ch04_4_1.png",
+        "references/textbook_images/ch04_4_2.png",
+        "references/textbook_images/ch04_4_3.png",
+        "references/textbook_images/ch04_4_4.png",
+        "references/textbook_images/ex_5_8.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-12：含受控源的一阶 RL 零输入响应",
+          "range": [
+            1278,
+            1385
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1332,
+            1385
+          ]
+        }
+      ]
+    },
+    "4.5": {
+      "title": "一阶电路的零状态响应",
+      "range": [
+        1392,
+        1748
+      ],
+      "microsteps": {
+        "1": [
+          1400,
+          1468
+        ],
+        "2": [
+          1469,
+          1543
+        ],
+        "3": [
+          1544,
+          1569
+        ],
+        "4": [
+          1570,
+          1632
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/an_5_3.png",
+        "references/textbook_images/an_5_4.png",
+        "references/textbook_images/ch04_5_1.png",
+        "references/textbook_images/ch04_5_2.png",
+        "references/textbook_images/ch04_5_3.png",
+        "references/textbook_images/ex_5_10.png",
+        "references/textbook_images/ex_5_9.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-14：一阶 RL 电路的零状态响应",
+          "range": [
+            1633,
+            1696
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1641,
+            1696
+          ]
+        },
+        {
+          "title": "例题 5-15：含电容和电感的两个零状态支路",
+          "range": [
+            1697,
+            1742
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1705,
+            1742
+          ]
+        }
+      ]
+    },
+    "4.6": {
+      "title": "一阶电路的全响应",
+      "range": [
+        1749,
+        1922
+      ],
+      "microsteps": {
+        "1": [
+          1757,
+          1788
+        ],
+        "2": [
+          1789,
+          1814
+        ],
+        "3": [
+          1815,
+          1834
+        ],
+        "4": [
+          1835,
+          1854
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex_5_11.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-16：一阶 RC 电路的全响应分解",
+          "range": [
+            1855,
+            1916
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1863,
+            1916
+          ]
+        }
+      ]
+    },
+    "4.7": {
+      "title": "一阶电路的三要素法",
+      "range": [
+        1923,
+        2109
+      ],
+      "microsteps": {
+        "1": [
+          1931,
+          1962
+        ],
+        "2": [
+          1963,
+          1982
+        ],
+        "3": [
+          1983,
+          2042
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/an_7_1.png",
+        "references/textbook_images/an_7_2.png",
+        "references/textbook_images/ch04_7_1.png",
+        "references/textbook_images/ex_5_12.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-19：三要素法求电容电压与电阻电压",
+          "range": [
+            2043,
+            2106
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            2051,
+            2106
+          ]
+        }
+      ]
+    }
+  }
+}

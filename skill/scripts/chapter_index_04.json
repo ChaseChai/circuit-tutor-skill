@@ -1,0 +1,1916 @@
+{
+  "schema_version": 3,
+  "chapter": 4,
+  "chapter_title": "第四章 一阶电路（对应教材第5章）",
+  "source": "references/第四章.md",
+  "source_sha256": "822cd080f0709ccac5751db3d372a37fb1d004208f029aed8aeaeca1156c438b",
+  "source_line_count": 2109,
+  "line_numbers_are_1_based_inclusive": true,
+  "source_is_unique_fact_source": true,
+  "runtime_source_mutation": false,
+  "runtime_index_rebuild": false,
+  "capabilities": {
+    "supports_images": true,
+    "supports_textbook_examples": true
+  },
+  "sections": {
+    "4.1": {
+      "title": "电容元件",
+      "range": [
+        22,
+        404
+      ],
+      "microsteps": {
+        "1": [
+          30,
+          59
+        ],
+        "2": [
+          60,
+          89
+        ],
+        "3": [
+          90,
+          121
+        ],
+        "4": [
+          122,
+          151
+        ],
+        "5": [
+          223,
+          260
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 46,
+          "range": [
+            46,
+            58
+          ]
+        },
+        {
+          "marker_line": 76,
+          "range": [
+            76,
+            88
+          ]
+        },
+        {
+          "marker_line": 108,
+          "range": [
+            108,
+            120
+          ]
+        },
+        {
+          "marker_line": 138,
+          "range": [
+            138,
+            150
+          ]
+        },
+        {
+          "marker_line": 247,
+          "range": [
+            247,
+            259
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 172,
+          "range": [
+            172,
+            184
+          ]
+        },
+        {
+          "marker_line": 188,
+          "range": [
+            188,
+            200
+          ]
+        },
+        {
+          "marker_line": 204,
+          "range": [
+            204,
+            216
+          ]
+        },
+        {
+          "marker_line": 293,
+          "range": [
+            293,
+            305
+          ]
+        },
+        {
+          "marker_line": 309,
+          "range": [
+            309,
+            321
+          ]
+        },
+        {
+          "marker_line": 365,
+          "range": [
+            365,
+            377
+          ]
+        },
+        {
+          "marker_line": 381,
+          "range": [
+            381,
+            393
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-1：已知电压波形求电容电流、功率和储能",
+          "range": [
+            152,
+            222
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            168,
+            222
+          ]
+        },
+        {
+          "title": "例题 5-2：求 a、b 端的等效电容",
+          "range": [
+            261,
+            326
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            289,
+            326
+          ]
+        },
+        {
+          "title": "例题 5-3：求串联电容上的电压",
+          "range": [
+            327,
+            398
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            361,
+            398
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex_5_1.png",
+        "references/textbook_images/ex_5_2.png",
+        "references/textbook_images/ex_5_3.png"
+      ]
+    },
+    "4.2": {
+      "title": "电感元件",
+      "range": [
+        405,
+        771
+      ],
+      "microsteps": {
+        "1": [
+          413,
+          438
+        ],
+        "2": [
+          439,
+          468
+        ],
+        "3": [
+          469,
+          500
+        ],
+        "4": [
+          501,
+          530
+        ],
+        "5": [
+          607,
+          653
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 425,
+          "range": [
+            425,
+            437
+          ]
+        },
+        {
+          "marker_line": 455,
+          "range": [
+            455,
+            467
+          ]
+        },
+        {
+          "marker_line": 487,
+          "range": [
+            487,
+            499
+          ]
+        },
+        {
+          "marker_line": 517,
+          "range": [
+            517,
+            529
+          ]
+        },
+        {
+          "marker_line": 639,
+          "range": [
+            639,
+            651
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 573,
+          "range": [
+            573,
+            585
+          ]
+        },
+        {
+          "marker_line": 589,
+          "range": [
+            589,
+            601
+          ]
+        },
+        {
+          "marker_line": 674,
+          "range": [
+            674,
+            686
+          ]
+        },
+        {
+          "marker_line": 690,
+          "range": [
+            690,
+            702
+          ]
+        },
+        {
+          "marker_line": 732,
+          "range": [
+            732,
+            744
+          ]
+        },
+        {
+          "marker_line": 748,
+          "range": [
+            748,
+            760
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-4：已知电感电流求电压与储能",
+          "range": [
+            531,
+            606
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            569,
+            606
+          ]
+        },
+        {
+          "title": "例题 5-5：求图示电感网络 a、b 端的等效电感",
+          "range": [
+            654,
+            707
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            670,
+            707
+          ]
+        },
+        {
+          "title": "例题 5-6：将含电容、电感的网络化为最简形式",
+          "range": [
+            708,
+            765
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            728,
+            765
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex_5_4.png",
+        "references/textbook_images/ex_5_5.png"
+      ]
+    },
+    "4.3": {
+      "title": "换路定则及初始值的确定",
+      "range": [
+        772,
+        1028
+      ],
+      "microsteps": {
+        "1": [
+          780,
+          799
+        ],
+        "2": [
+          800,
+          825
+        ],
+        "3": [
+          826,
+          845
+        ],
+        "4": [
+          846,
+          865
+        ],
+        "5": [
+          866,
+          885
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 786,
+          "range": [
+            786,
+            798
+          ]
+        },
+        {
+          "marker_line": 812,
+          "range": [
+            812,
+            824
+          ]
+        },
+        {
+          "marker_line": 832,
+          "range": [
+            832,
+            844
+          ]
+        },
+        {
+          "marker_line": 852,
+          "range": [
+            852,
+            864
+          ]
+        },
+        {
+          "marker_line": 872,
+          "range": [
+            872,
+            884
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 916,
+          "range": [
+            916,
+            928
+          ]
+        },
+        {
+          "marker_line": 932,
+          "range": [
+            932,
+            944
+          ]
+        },
+        {
+          "marker_line": 988,
+          "range": [
+            988,
+            1000
+          ]
+        },
+        {
+          "marker_line": 1004,
+          "range": [
+            1004,
+            1016
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-7：求换路后各电量的初始值",
+          "range": [
+            886,
+            949
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            912,
+            949
+          ]
+        },
+        {
+          "title": "例题 5-8：求含电容、电感电路中各量的初始值及变化率",
+          "range": [
+            950,
+            1022
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            984,
+            1022
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex_5_6.png",
+        "references/textbook_images/ex_5_7.png"
+      ]
+    },
+    "4.4": {
+      "title": "一阶电路的零输入响应",
+      "range": [
+        1029,
+        1391
+      ],
+      "microsteps": {
+        "1": [
+          1037,
+          1056
+        ],
+        "2": [
+          1057,
+          1108
+        ],
+        "3": [
+          1109,
+          1172
+        ],
+        "4": [
+          1173,
+          1194
+        ],
+        "5": [
+          1195,
+          1277
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1043,
+          "range": [
+            1043,
+            1055
+          ]
+        },
+        {
+          "marker_line": 1179,
+          "range": [
+            1179,
+            1191
+          ]
+        },
+        {
+          "marker_line": 1201,
+          "range": [
+            1201,
+            1213
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 1336,
+          "range": [
+            1336,
+            1348
+          ]
+        },
+        {
+          "marker_line": 1352,
+          "range": [
+            1352,
+            1364
+          ]
+        },
+        {
+          "marker_line": 1368,
+          "range": [
+            1368,
+            1380
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-12：含受控源的一阶 RL 零输入响应",
+          "range": [
+            1278,
+            1385
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1332,
+            1385
+          ]
+        }
+      ],
+      "worked_example_blocks": [
+        {
+          "title": "讲解题：一阶 RC 电路的零输入响应",
+          "range": [
+            1079,
+            1108
+          ]
+        },
+        {
+          "title": "讲解题：一阶 RL 电路的零输入响应",
+          "range": [
+            1139,
+            1172
+          ]
+        },
+        {
+          "title": "讲解题：求一阶 RL 电路的时间常数",
+          "range": [
+            1224,
+            1237
+          ]
+        },
+        {
+          "title": "讲解题：含分压与并联电阻的一阶 RC 零输入响应",
+          "range": [
+            1238,
+            1277
+          ]
+        }
+      ],
+      "image_paths": [
+        "references/textbook_images/ch04_4_1.png",
+        "references/textbook_images/ch04_4_2.png",
+        "references/textbook_images/ch04_4_3.png",
+        "references/textbook_images/ch04_4_4.png",
+        "references/textbook_images/ex_5_8.png"
+      ]
+    },
+    "4.5": {
+      "title": "一阶电路的零状态响应",
+      "range": [
+        1392,
+        1748
+      ],
+      "microsteps": {
+        "1": [
+          1400,
+          1468
+        ],
+        "2": [
+          1469,
+          1543
+        ],
+        "3": [
+          1544,
+          1569
+        ],
+        "4": [
+          1570,
+          1632
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1556,
+          "range": [
+            1556,
+            1568
+          ]
+        },
+        {
+          "marker_line": 1576,
+          "range": [
+            1576,
+            1588
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 1645,
+          "range": [
+            1645,
+            1657
+          ]
+        },
+        {
+          "marker_line": 1661,
+          "range": [
+            1661,
+            1673
+          ]
+        },
+        {
+          "marker_line": 1677,
+          "range": [
+            1677,
+            1689
+          ]
+        },
+        {
+          "marker_line": 1709,
+          "range": [
+            1709,
+            1721
+          ]
+        },
+        {
+          "marker_line": 1725,
+          "range": [
+            1725,
+            1737
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-14：一阶 RL 电路的零状态响应",
+          "range": [
+            1633,
+            1696
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1641,
+            1696
+          ]
+        },
+        {
+          "title": "例题 5-15：含电容和电感的两个零状态支路",
+          "range": [
+            1697,
+            1742
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1705,
+            1742
+          ]
+        }
+      ],
+      "worked_example_blocks": [
+        {
+          "title": "讲解题：一阶 RC 电路的零状态响应",
+          "range": [
+            1418,
+            1468
+          ]
+        },
+        {
+          "title": "讲解题：一阶 RL 电路的零状态响应",
+          "range": [
+            1493,
+            1543
+          ]
+        },
+        {
+          "title": "讲解题：例 5-13 一阶 RC 电路的零状态响应与曲线",
+          "range": [
+            1590,
+            1632
+          ]
+        }
+      ],
+      "image_paths": [
+        "references/textbook_images/an_5_3.png",
+        "references/textbook_images/an_5_4.png",
+        "references/textbook_images/ch04_5_1.png",
+        "references/textbook_images/ch04_5_2.png",
+        "references/textbook_images/ch04_5_3.png",
+        "references/textbook_images/ex_5_10.png",
+        "references/textbook_images/ex_5_9.png"
+      ]
+    },
+    "4.6": {
+      "title": "一阶电路的全响应",
+      "range": [
+        1749,
+        1922
+      ],
+      "microsteps": {
+        "1": [
+          1757,
+          1788
+        ],
+        "2": [
+          1789,
+          1814
+        ],
+        "3": [
+          1815,
+          1834
+        ],
+        "4": [
+          1835,
+          1854
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1775,
+          "range": [
+            1775,
+            1787
+          ]
+        },
+        {
+          "marker_line": 1801,
+          "range": [
+            1801,
+            1813
+          ]
+        },
+        {
+          "marker_line": 1821,
+          "range": [
+            1821,
+            1833
+          ]
+        },
+        {
+          "marker_line": 1841,
+          "range": [
+            1841,
+            1853
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 1867,
+          "range": [
+            1867,
+            1879
+          ]
+        },
+        {
+          "marker_line": 1883,
+          "range": [
+            1883,
+            1895
+          ]
+        },
+        {
+          "marker_line": 1899,
+          "range": [
+            1899,
+            1911
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-16：一阶 RC 电路的全响应分解",
+          "range": [
+            1855,
+            1916
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1863,
+            1916
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex_5_11.png"
+      ]
+    },
+    "4.7": {
+      "title": "一阶电路的三要素法",
+      "range": [
+        1923,
+        2109
+      ],
+      "microsteps": {
+        "1": [
+          1931,
+          1962
+        ],
+        "2": [
+          1963,
+          1982
+        ],
+        "3": [
+          1983,
+          2042
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1949,
+          "range": [
+            1949,
+            1961
+          ]
+        },
+        {
+          "marker_line": 1969,
+          "range": [
+            1969,
+            1981
+          ]
+        },
+        {
+          "marker_line": 1989,
+          "range": [
+            1989,
+            2001
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 2055,
+          "range": [
+            2055,
+            2067
+          ]
+        },
+        {
+          "marker_line": 2073,
+          "range": [
+            2073,
+            2085
+          ]
+        },
+        {
+          "marker_line": 2089,
+          "range": [
+            2089,
+            2101
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 5-19：三要素法求电容电压与电阻电压",
+          "range": [
+            2043,
+            2106
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            2051,
+            2106
+          ]
+        }
+      ],
+      "worked_example_blocks": [
+        {
+          "title": "讲解题：例 5-17 脉冲激励下 RL 电路的分段响应",
+          "range": [
+            2003,
+            2042
+          ]
+        }
+      ],
+      "image_paths": [
+        "references/textbook_images/an_7_1.png",
+        "references/textbook_images/an_7_2.png",
+        "references/textbook_images/ch04_7_1.png",
+        "references/textbook_images/ex_5_12.png"
+      ]
+    }
+  },
+  "heading_outline": [
+    {
+      "title": "《电路分析基础（第四版）》第四章教学提示词",
+      "level": 1,
+      "range": [
+        1,
+        19
+      ]
+    },
+    {
+      "title": "最高准则：完全按本章脚本执行",
+      "level": 2,
+      "range": [
+        3,
+        8
+      ]
+    },
+    {
+      "title": "一、本章学习目标",
+      "level": 2,
+      "range": [
+        9,
+        19
+      ]
+    },
+    {
+      "title": "第四章各节教学脚本",
+      "level": 1,
+      "range": [
+        20,
+        2109
+      ]
+    },
+    {
+      "title": "4.1 电容元件",
+      "level": 2,
+      "range": [
+        22,
+        404
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        24,
+        29
+      ]
+    },
+    {
+      "title": "微步1：电容定义与单位",
+      "level": 3,
+      "range": [
+        30,
+        59
+      ]
+    },
+    {
+      "title": "微步2：电容 VCR 与动态特性",
+      "level": 3,
+      "range": [
+        60,
+        89
+      ]
+    },
+    {
+      "title": "微步3：积分形式、连续性与记忆性",
+      "level": 3,
+      "range": [
+        90,
+        121
+      ]
+    },
+    {
+      "title": "微步4：电容功率与储能",
+      "level": 3,
+      "range": [
+        122,
+        151
+      ]
+    },
+    {
+      "title": "例题 5-1：已知电压波形求电容电流、功率和储能",
+      "level": 3,
+      "range": [
+        152,
+        222
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        168,
+        222
+      ]
+    },
+    {
+      "title": "小问1：第一时间段的电流",
+      "level": 5,
+      "range": [
+        172,
+        187
+      ]
+    },
+    {
+      "title": "小问2：第二时间段的电流与功率",
+      "level": 5,
+      "range": [
+        188,
+        203
+      ]
+    },
+    {
+      "title": "小问3：储能表达式",
+      "level": 5,
+      "range": [
+        204,
+        222
+      ]
+    },
+    {
+      "title": "微步5：电容的串并联等效",
+      "level": 3,
+      "range": [
+        223,
+        260
+      ]
+    },
+    {
+      "title": "例题 5-2：求 a、b 端的等效电容",
+      "level": 3,
+      "range": [
+        261,
+        326
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        289,
+        326
+      ]
+    },
+    {
+      "title": "小问1：c、d 两端的等效电容",
+      "level": 5,
+      "range": [
+        293,
+        308
+      ]
+    },
+    {
+      "title": "小问2：a、b 端的最终等效电容",
+      "level": 5,
+      "range": [
+        309,
+        326
+      ]
+    },
+    {
+      "title": "例题 5-3：求串联电容上的电压",
+      "level": 3,
+      "range": [
+        327,
+        398
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        361,
+        398
+      ]
+    },
+    {
+      "title": "小问1：并联等效电容",
+      "level": 5,
+      "range": [
+        365,
+        380
+      ]
+    },
+    {
+      "title": "小问2：串联电容的电压",
+      "level": 5,
+      "range": [
+        381,
+        398
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        399,
+        404
+      ]
+    },
+    {
+      "title": "4.2 电感元件",
+      "level": 2,
+      "range": [
+        405,
+        771
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        407,
+        412
+      ]
+    },
+    {
+      "title": "微步1：电感定义与单位",
+      "level": 3,
+      "range": [
+        413,
+        438
+      ]
+    },
+    {
+      "title": "微步2：电感 VCR 与动态特性",
+      "level": 3,
+      "range": [
+        439,
+        468
+      ]
+    },
+    {
+      "title": "微步3：积分形式、连续性与记忆性",
+      "level": 3,
+      "range": [
+        469,
+        500
+      ]
+    },
+    {
+      "title": "微步4：电感功率与储能",
+      "level": 3,
+      "range": [
+        501,
+        530
+      ]
+    },
+    {
+      "title": "例题 5-4：已知电感电流求电压与储能",
+      "level": 3,
+      "range": [
+        531,
+        606
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        569,
+        606
+      ]
+    },
+    {
+      "title": "小问1：电感电压的计算关系",
+      "level": 5,
+      "range": [
+        573,
+        588
+      ]
+    },
+    {
+      "title": "小问2：初始储能",
+      "level": 5,
+      "range": [
+        589,
+        606
+      ]
+    },
+    {
+      "title": "微步5：电感的串并联等效",
+      "level": 3,
+      "range": [
+        607,
+        653
+      ]
+    },
+    {
+      "title": "例题 5-5：求图示电感网络 a、b 端的等效电感",
+      "level": 3,
+      "range": [
+        654,
+        707
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        670,
+        707
+      ]
+    },
+    {
+      "title": "小问1：c、d 端等效电感",
+      "level": 5,
+      "range": [
+        674,
+        689
+      ]
+    },
+    {
+      "title": "小问2：a、b 端最终等效电感",
+      "level": 5,
+      "range": [
+        690,
+        707
+      ]
+    },
+    {
+      "title": "例题 5-6：将含电容、电感的网络化为最简形式",
+      "level": 3,
+      "range": [
+        708,
+        765
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        728,
+        765
+      ]
+    },
+    {
+      "title": "小问1：等效电容",
+      "level": 5,
+      "range": [
+        732,
+        747
+      ]
+    },
+    {
+      "title": "小问2：等效电感",
+      "level": 5,
+      "range": [
+        748,
+        765
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        766,
+        771
+      ]
+    },
+    {
+      "title": "4.3 换路定则及初始值的确定",
+      "level": 2,
+      "range": [
+        772,
+        1028
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        774,
+        779
+      ]
+    },
+    {
+      "title": "微步1：换路与 \\(0^-\\)、\\(0^+\\) 表示",
+      "level": 3,
+      "range": [
+        780,
+        799
+      ]
+    },
+    {
+      "title": "微步2：换路定则",
+      "level": 3,
+      "range": [
+        800,
+        825
+      ]
+    },
+    {
+      "title": "微步3：由 \\(0^-\\) 等效电路求初态",
+      "level": 3,
+      "range": [
+        826,
+        845
+      ]
+    },
+    {
+      "title": "微步4：由 \\(0^+\\) 等效电路求其余初始值",
+      "level": 3,
+      "range": [
+        846,
+        865
+      ]
+    },
+    {
+      "title": "微步5：求初始值的计算步骤",
+      "level": 3,
+      "range": [
+        866,
+        885
+      ]
+    },
+    {
+      "title": "例题 5-7：求换路后各电量的初始值",
+      "level": 3,
+      "range": [
+        886,
+        949
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        912,
+        949
+      ]
+    },
+    {
+      "title": "小问1：电感初始电流",
+      "level": 5,
+      "range": [
+        916,
+        931
+      ]
+    },
+    {
+      "title": "小问2：电流变化率",
+      "level": 5,
+      "range": [
+        932,
+        949
+      ]
+    },
+    {
+      "title": "例题 5-8：求含电容、电感电路中各量的初始值及变化率",
+      "level": 3,
+      "range": [
+        950,
+        1022
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        984,
+        1022
+      ]
+    },
+    {
+      "title": "小问1：换路定则确定状态量",
+      "level": 5,
+      "range": [
+        988,
+        1003
+      ]
+    },
+    {
+      "title": "小问2：电感电流变化率",
+      "level": 5,
+      "range": [
+        1004,
+        1022
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        1023,
+        1028
+      ]
+    },
+    {
+      "title": "4.4 一阶电路的零输入响应",
+      "level": 2,
+      "range": [
+        1029,
+        1391
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1031,
+        1036
+      ]
+    },
+    {
+      "title": "微步1：动态电路与响应分类",
+      "level": 3,
+      "range": [
+        1037,
+        1056
+      ]
+    },
+    {
+      "title": "微步2：一阶 RC 电路的零输入响应",
+      "level": 3,
+      "range": [
+        1057,
+        1108
+      ]
+    },
+    {
+      "title": "讲解题：一阶 RC 电路的零输入响应",
+      "level": 4,
+      "range": [
+        1079,
+        1108
+      ]
+    },
+    {
+      "title": "微步3：一阶 RL 电路的零输入响应",
+      "level": 3,
+      "range": [
+        1109,
+        1172
+      ]
+    },
+    {
+      "title": "讲解题：一阶 RL 电路的零输入响应",
+      "level": 4,
+      "range": [
+        1139,
+        1172
+      ]
+    },
+    {
+      "title": "微步4：时间常数的物理意义",
+      "level": 3,
+      "range": [
+        1173,
+        1194
+      ]
+    },
+    {
+      "title": "微步5：含复杂电路时等效电阻的求法",
+      "level": 3,
+      "range": [
+        1195,
+        1277
+      ]
+    },
+    {
+      "title": "讲解题：求一阶 RL 电路的时间常数",
+      "level": 4,
+      "range": [
+        1224,
+        1237
+      ]
+    },
+    {
+      "title": "讲解题：含分压与并联电阻的一阶 RC 零输入响应",
+      "level": 4,
+      "range": [
+        1238,
+        1277
+      ]
+    },
+    {
+      "title": "例题 5-12：含受控源的一阶 RL 零输入响应",
+      "level": 3,
+      "range": [
+        1278,
+        1385
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        1332,
+        1385
+      ]
+    },
+    {
+      "title": "小问1：含受控源网络的等效电阻",
+      "level": 5,
+      "range": [
+        1336,
+        1351
+      ]
+    },
+    {
+      "title": "小问2：时间常数",
+      "level": 5,
+      "range": [
+        1352,
+        1367
+      ]
+    },
+    {
+      "title": "小问3：端口电压",
+      "level": 5,
+      "range": [
+        1368,
+        1385
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        1386,
+        1391
+      ]
+    },
+    {
+      "title": "4.5 一阶电路的零状态响应",
+      "level": 2,
+      "range": [
+        1392,
+        1748
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1394,
+        1399
+      ]
+    },
+    {
+      "title": "微步1：一阶 RC 电路的零状态响应",
+      "level": 3,
+      "range": [
+        1400,
+        1468
+      ]
+    },
+    {
+      "title": "讲解题：一阶 RC 电路的零状态响应",
+      "level": 4,
+      "range": [
+        1418,
+        1468
+      ]
+    },
+    {
+      "title": "微步2：一阶 RL 电路的零状态响应",
+      "level": 3,
+      "range": [
+        1469,
+        1543
+      ]
+    },
+    {
+      "title": "讲解题：一阶 RL 电路的零状态响应",
+      "level": 4,
+      "range": [
+        1493,
+        1543
+      ]
+    },
+    {
+      "title": "微步3：零状态响应的标准形式与齐次/叠加性",
+      "level": 3,
+      "range": [
+        1544,
+        1569
+      ]
+    },
+    {
+      "title": "微步4：充电效率与复杂电路求 R",
+      "level": 3,
+      "range": [
+        1570,
+        1632
+      ]
+    },
+    {
+      "title": "讲解题：例 5-13 一阶 RC 电路的零状态响应与曲线",
+      "level": 4,
+      "range": [
+        1590,
+        1632
+      ]
+    },
+    {
+      "title": "例题 5-14：一阶 RL 电路的零状态响应",
+      "level": 3,
+      "range": [
+        1633,
+        1696
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        1641,
+        1696
+      ]
+    },
+    {
+      "title": "小问1：稳态值与等效电阻",
+      "level": 5,
+      "range": [
+        1645,
+        1660
+      ]
+    },
+    {
+      "title": "小问2：时间常数与电感电流",
+      "level": 5,
+      "range": [
+        1661,
+        1676
+      ]
+    },
+    {
+      "title": "小问3：电阻两端电压",
+      "level": 5,
+      "range": [
+        1677,
+        1696
+      ]
+    },
+    {
+      "title": "例题 5-15：含电容和电感的两个零状态支路",
+      "level": 3,
+      "range": [
+        1697,
+        1742
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        1705,
+        1742
+      ]
+    },
+    {
+      "title": "小问1：两支路的等效电阻和时间常数",
+      "level": 5,
+      "range": [
+        1709,
+        1724
+      ]
+    },
+    {
+      "title": "小问2：两个状态变量的零状态响应",
+      "level": 5,
+      "range": [
+        1725,
+        1742
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        1743,
+        1748
+      ]
+    },
+    {
+      "title": "4.6 一阶电路的全响应",
+      "level": 2,
+      "range": [
+        1749,
+        1922
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1751,
+        1756
+      ]
+    },
+    {
+      "title": "微步1：全响应 = 零输入响应 + 零状态响应",
+      "level": 3,
+      "range": [
+        1757,
+        1788
+      ]
+    },
+    {
+      "title": "微步2：经典法——稳态响应与暂态响应",
+      "level": 3,
+      "range": [
+        1789,
+        1814
+      ]
+    },
+    {
+      "title": "微步3：两种分解的关系与充放电判断",
+      "level": 3,
+      "range": [
+        1815,
+        1834
+      ]
+    },
+    {
+      "title": "微步4：开关分割无关部分时的影响",
+      "level": 3,
+      "range": [
+        1835,
+        1854
+      ]
+    },
+    {
+      "title": "例题 5-16：一阶 RC 电路的全响应分解",
+      "level": 3,
+      "range": [
+        1855,
+        1916
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        1863,
+        1916
+      ]
+    },
+    {
+      "title": "小问1：初始值、稳态值与时间常数",
+      "level": 5,
+      "range": [
+        1867,
+        1882
+      ]
+    },
+    {
+      "title": "小问2：零输入响应和零状态响应",
+      "level": 5,
+      "range": [
+        1883,
+        1898
+      ]
+    },
+    {
+      "title": "小问3：全响应与分量辨认",
+      "level": 5,
+      "range": [
+        1899,
+        1916
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        1917,
+        1922
+      ]
+    },
+    {
+      "title": "4.7 一阶电路的三要素法",
+      "level": 2,
+      "range": [
+        1923,
+        2109
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1925,
+        1930
+      ]
+    },
+    {
+      "title": "微步1：三要素公式的推导",
+      "level": 3,
+      "range": [
+        1931,
+        1962
+      ]
+    },
+    {
+      "title": "微步2：三要素的含义与适用范围",
+      "level": 3,
+      "range": [
+        1963,
+        1982
+      ]
+    },
+    {
+      "title": "微步3：求解步骤",
+      "level": 3,
+      "range": [
+        1983,
+        2042
+      ]
+    },
+    {
+      "title": "讲解题：例 5-17 脉冲激励下 RL 电路的分段响应",
+      "level": 4,
+      "range": [
+        2003,
+        2042
+      ]
+    },
+    {
+      "title": "例题 5-19：三要素法求电容电压与电阻电压",
+      "level": 3,
+      "range": [
+        2043,
+        2106
+      ]
+    },
+    {
+      "title": "教材例题分步四选一作答题",
+      "level": 4,
+      "range": [
+        2051,
+        2106
+      ]
+    },
+    {
+      "title": "小问1：电容电压的三要素与全响应",
+      "level": 5,
+      "range": [
+        2055,
+        2072
+      ]
+    },
+    {
+      "title": "小问2：电容电压的响应分量",
+      "level": 5,
+      "range": [
+        2073,
+        2088
+      ]
+    },
+    {
+      "title": "小问3：电阻电压 \\(u_R(t)\\)",
+      "level": 5,
+      "range": [
+        2089,
+        2106
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        2107,
+        2109
+      ]
+    }
+  ],
+  "use_policy": [
+    "Verify source_sha256 before indexed reads; a mismatch is a release/runtime error and must not trigger runtime source or index mutation.",
+    "Use the smallest action-specific source range; never teach from index text.",
+    "Index generation is a release-time operation only; runtime teaching must not write this skill directory.",
+    "For a fixed question, read the full question block from the matching chapter source and copy its A-D options verbatim.",
+    "If mapping, range, or checksum validation fails, stop indexed teaching and locate the matching chapter source by heading."
+  ]
+}

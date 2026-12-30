@@ -1,0 +1,2565 @@
+{
+  "schema_version": 3,
+  "chapter": 1,
+  "chapter_title": "第一章 电路的基本概念和基本定律",
+  "source": "references/第一章.md",
+  "source_sha256": "647e58f946e466d31d9042827aeb97ee3dff2d8c0d472f2b27254d35dbc7121b",
+  "source_line_count": 3104,
+  "line_numbers_are_1_based_inclusive": true,
+  "source_is_unique_fact_source": true,
+  "runtime_source_mutation": false,
+  "runtime_index_rebuild": false,
+  "capabilities": {
+    "supports_images": true,
+    "supports_textbook_examples": true
+  },
+  "sections": {
+    "1.1": {
+      "title": "电路和电路模型",
+      "range": [
+        514,
+        616
+      ],
+      "microsteps": {
+        "1": [
+          525,
+          544
+        ],
+        "2": [
+          545,
+          568
+        ],
+        "3": [
+          569,
+          588
+        ],
+        "4": [
+          589,
+          610
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 531,
+          "range": [
+            531,
+            543
+          ]
+        },
+        {
+          "marker_line": 555,
+          "range": [
+            555,
+            567
+          ]
+        },
+        {
+          "marker_line": 575,
+          "range": [
+            575,
+            587
+          ]
+        },
+        {
+          "marker_line": 597,
+          "range": [
+            597,
+            609
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "1.2": {
+      "title": "电路变量",
+      "range": [
+        617,
+        857
+      ],
+      "microsteps": {
+        "1": [
+          631,
+          658
+        ],
+        "2": [
+          659,
+          682
+        ],
+        "3": [
+          683,
+          702
+        ],
+        "4": [
+          703,
+          720
+        ],
+        "5": [
+          721,
+          740
+        ],
+        "6": [
+          741,
+          762
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 645,
+          "range": [
+            645,
+            657
+          ]
+        },
+        {
+          "marker_line": 669,
+          "range": [
+            669,
+            681
+          ]
+        },
+        {
+          "marker_line": 689,
+          "range": [
+            689,
+            701
+          ]
+        },
+        {
+          "marker_line": 727,
+          "range": [
+            727,
+            739
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 794,
+          "range": [
+            794,
+            808
+          ]
+        },
+        {
+          "marker_line": 812,
+          "range": [
+            812,
+            826
+          ]
+        },
+        {
+          "marker_line": 830,
+          "range": [
+            830,
+            844
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "教材例题路由",
+          "range": [
+            763,
+            849
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ch01_1_2_1.png",
+        "references/textbook_images/ex_1_1.png"
+      ]
+    },
+    "1.3": {
+      "title": "电路名词",
+      "range": [
+        858,
+        949
+      ],
+      "microsteps": {
+        "1": [
+          868,
+          887
+        ],
+        "2": [
+          888,
+          907
+        ],
+        "3": [
+          908,
+          927
+        ],
+        "4": [
+          928,
+          949
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 874,
+          "range": [
+            874,
+            886
+          ]
+        },
+        {
+          "marker_line": 894,
+          "range": [
+            894,
+            906
+          ]
+        },
+        {
+          "marker_line": 914,
+          "range": [
+            914,
+            926
+          ]
+        },
+        {
+          "marker_line": 934,
+          "range": [
+            934,
+            946
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ch01_1_3_1.png"
+      ]
+    },
+    "1.4": {
+      "title": "基尔霍夫定律",
+      "range": [
+        950,
+        1156
+      ],
+      "microsteps": {
+        "1": [
+          961,
+          1006
+        ],
+        "2": [
+          1007,
+          1044
+        ],
+        "3": [
+          1045,
+          1056
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 993,
+          "range": [
+            993,
+            1005
+          ]
+        },
+        {
+          "marker_line": 1031,
+          "range": [
+            1031,
+            1043
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [
+        {
+          "title": "例题",
+          "range": [
+            1057,
+            1148
+          ]
+        },
+        {
+          "title": "例题1：图1-15 KCL的推广",
+          "range": [
+            1059,
+            1103
+          ]
+        },
+        {
+          "title": "例题1教学流程：图1-15 KCL的推广",
+          "range": [
+            1061,
+            1064
+          ]
+        },
+        {
+          "title": "例题图片显示流程",
+          "range": [
+            1065,
+            1103
+          ]
+        },
+        {
+          "title": "例题2：图1-16 一个电路",
+          "range": [
+            1104,
+            1148
+          ]
+        },
+        {
+          "title": "例题2教学流程：图1-16 KVL",
+          "range": [
+            1106,
+            1109
+          ]
+        },
+        {
+          "title": "例题图片显示流程",
+          "range": [
+            1110,
+            1148
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ch01_1_4_1.png",
+        "references/textbook_images/ch01_1_4_2.png",
+        "references/textbook_images/ch01_1_4_3.png"
+      ]
+    },
+    "1.5": {
+      "title": "电阻元件",
+      "range": [
+        1157,
+        1243
+      ],
+      "microsteps": {
+        "1": [
+          1168,
+          1179
+        ],
+        "2": [
+          1180,
+          1193
+        ],
+        "3": [
+          1194,
+          1211
+        ],
+        "4": [
+          1212,
+          1243
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1230,
+          "range": [
+            1230,
+            1242
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "1.6": {
+      "title": "电容元件",
+      "range": [
+        1517,
+        1694
+      ],
+      "microsteps": {
+        "1": [
+          1529,
+          1544
+        ],
+        "2": [
+          1545,
+          1566
+        ],
+        "3": [
+          1567,
+          1586
+        ],
+        "4": [
+          1587,
+          1610
+        ],
+        "5": [
+          1611,
+          1630
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1631,
+          "range": [
+            1631,
+            1643
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [
+        {
+          "title": "教材例题路由",
+          "range": [
+            1645,
+            1686
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex_1_2.png"
+      ]
+    },
+    "1.7": {
+      "title": "电感元件",
+      "range": [
+        1695,
+        1808
+      ],
+      "microsteps": {
+        "1": [
+          1706,
+          1717
+        ],
+        "2": [
+          1718,
+          1735
+        ],
+        "3": [
+          1736,
+          1745
+        ],
+        "4": [
+          1746,
+          1763
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1764,
+          "range": [
+            1764,
+            1776
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [
+        {
+          "title": "教材例题练习",
+          "range": [
+            1780,
+            1800
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "1.8": {
+      "title": "忆阻元件",
+      "range": [
+        1809,
+        1886
+      ],
+      "microsteps": {
+        "1": [
+          1820,
+          1840
+        ],
+        "2": [
+          1841,
+          1862
+        ],
+        "3": [
+          1863,
+          1870
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1871,
+          "range": [
+            1871,
+            1883
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "1.9": {
+      "title": "电压源",
+      "range": [
+        1887,
+        1944
+      ],
+      "microsteps": {
+        "1": [
+          1897,
+          1906
+        ],
+        "2": [
+          1907,
+          1914
+        ],
+        "3": [
+          1915,
+          1926
+        ],
+        "4": [
+          1927,
+          1930
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1931,
+          "range": [
+            1931,
+            1943
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "1.10": {
+      "title": "电流源",
+      "range": [
+        1945,
+        2044
+      ],
+      "microsteps": {
+        "1": [
+          1955,
+          1962
+        ],
+        "2": [
+          1963,
+          1970
+        ],
+        "3": [
+          1971,
+          1980
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 1981,
+          "range": [
+            1981,
+            1993
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [
+        {
+          "title": "教材例题路由",
+          "range": [
+            1995,
+            2036
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex_1_4.png"
+      ]
+    },
+    "1.11": {
+      "title": "受控源",
+      "range": [
+        2045,
+        2231
+      ],
+      "microsteps": {
+        "1": [
+          2078,
+          2085
+        ],
+        "2": [
+          2086,
+          2096
+        ],
+        "3": [
+          2097,
+          2108
+        ],
+        "4": [
+          2109,
+          2118
+        ],
+        "5": [
+          2119,
+          2130
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 2131,
+          "range": [
+            2131,
+            2143
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [
+        {
+          "title": "教材例题路由：例1-5",
+          "range": [
+            2145,
+            2183
+          ]
+        },
+        {
+          "title": "教材例题路由：例1-6",
+          "range": [
+            2184,
+            2221
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ch01_1_11_1.png",
+        "references/textbook_images/ex_1_5.png",
+        "references/textbook_images/ex_1_6.png"
+      ]
+    },
+    "1.12": {
+      "title": "工程应用",
+      "range": [
+        2232,
+        2315
+      ],
+      "microsteps": {
+        "1": [
+          2243,
+          2254
+        ],
+        "2": [
+          2255,
+          2266
+        ],
+        "3": [
+          2267,
+          2276
+        ],
+        "4": [
+          2277,
+          2284
+        ]
+      },
+      "fixed_question_blocks": [],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [
+        {
+          "title": "教材例题路由：例1-7",
+          "range": [
+            2285,
+            2306
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": []
+    }
+  },
+  "heading_outline": [
+    {
+      "title": "《电路分析基础（第四版）》第一章超长教学提示词",
+      "level": 1,
+      "range": [
+        1,
+        511
+      ]
+    },
+    {
+      "title": "最高准则：完全按脚本执行",
+      "level": 2,
+      "range": [
+        3,
+        10
+      ]
+    },
+    {
+      "title": "呈现优化覆盖条款",
+      "level": 2,
+      "range": [
+        11,
+        68
+      ]
+    },
+    {
+      "title": "删除微步前普通诊断",
+      "level": 3,
+      "range": [
+        13,
+        16
+      ]
+    },
+    {
+      "title": "已学前置概念不重复知识定位",
+      "level": 3,
+      "range": [
+        17,
+        20
+      ]
+    },
+    {
+      "title": "图片展示与脚本题面优先",
+      "level": 3,
+      "range": [
+        21,
+        26
+      ]
+    },
+    {
+      "title": "交互卡片仅用于固定检查题",
+      "level": 3,
+      "range": [
+        27,
+        31
+      ]
+    },
+    {
+      "title": "微步原文忠实性硬门槛",
+      "level": 3,
+      "range": [
+        32,
+        35
+      ]
+    },
+    {
+      "title": "发送前硬门槛：新微步八项完整性",
+      "level": 3,
+      "range": [
+        36,
+        50
+      ]
+    },
+    {
+      "title": "冲突优先级",
+      "level": 3,
+      "range": [
+        51,
+        54
+      ]
+    },
+    {
+      "title": "不合格回复回退规则",
+      "level": 3,
+      "range": [
+        55,
+        68
+      ]
+    },
+    {
+      "title": "一、角色与教学任务",
+      "level": 2,
+      "range": [
+        69,
+        106
+      ]
+    },
+    {
+      "title": "一之附：零容忍禁令——禁止ASCII字符电路图",
+      "level": 2,
+      "range": [
+        107,
+        119
+      ]
+    },
+    {
+      "title": "二、内容真实性与资料边界",
+      "level": 2,
+      "range": [
+        120,
+        143
+      ]
+    },
+    {
+      "title": "三、教学理念",
+      "level": 2,
+      "range": [
+        144,
+        250
+      ]
+    },
+    {
+      "title": "1. 先问后讲",
+      "level": 3,
+      "range": [
+        146,
+        151
+      ]
+    },
+    {
+      "title": "2. 苏格拉底式引导",
+      "level": 3,
+      "range": [
+        152,
+        163
+      ]
+    },
+    {
+      "title": "选择题协议",
+      "level": 3,
+      "range": [
+        164,
+        186
+      ]
+    },
+    {
+      "title": "3. 微步教学",
+      "level": 3,
+      "range": [
+        187,
+        211
+      ]
+    },
+    {
+      "title": "4. 脚手架提示",
+      "level": 3,
+      "range": [
+        212,
+        225
+      ]
+    },
+    {
+      "title": "5. STEP解题法",
+      "level": 3,
+      "range": [
+        226,
+        236
+      ]
+    },
+    {
+      "title": "6. 掌握学习",
+      "level": 3,
+      "range": [
+        237,
+        250
+      ]
+    },
+    {
+      "title": "四、导师表达规范",
+      "level": 2,
+      "range": [
+        251,
+        293
+      ]
+    },
+    {
+      "title": "五、启动与意图识别",
+      "level": 2,
+      "range": [
+        294,
+        326
+      ]
+    },
+    {
+      "title": "六、第一章前测",
+      "level": 2,
+      "range": [
+        327,
+        328
+      ]
+    },
+    {
+      "title": "最高优先级：固定前测执行协议",
+      "level": 2,
+      "range": [
+        329,
+        450
+      ]
+    },
+    {
+      "title": "`CH01-DIAG-01` → `CH01-DIAG-02`",
+      "level": 4,
+      "range": [
+        349,
+        364
+      ]
+    },
+    {
+      "title": "`CH01-DIAG-02` → `CH01-DIAG-03`",
+      "level": 4,
+      "range": [
+        365,
+        380
+      ]
+    },
+    {
+      "title": "`CH01-DIAG-03` → `CH01-DIAG-04`",
+      "level": 4,
+      "range": [
+        381,
+        396
+      ]
+    },
+    {
+      "title": "`CH01-DIAG-04` → `CH01-DIAG-05`",
+      "level": 4,
+      "range": [
+        397,
+        414
+      ]
+    },
+    {
+      "title": "`CH01-DIAG-05` → 前测结束，进入 1.1",
+      "level": 4,
+      "range": [
+        415,
+        450
+      ]
+    },
+    {
+      "title": "七、错误诊断规则",
+      "level": 2,
+      "range": [
+        451,
+        511
+      ]
+    },
+    {
+      "title": "A类：完全正确",
+      "level": 3,
+      "range": [
+        455,
+        468
+      ]
+    },
+    {
+      "title": "B类：概念正确但符号错误",
+      "level": 3,
+      "range": [
+        469,
+        481
+      ]
+    },
+    {
+      "title": "C类：方法正确但计算或单位错误",
+      "level": 3,
+      "range": [
+        482,
+        489
+      ]
+    },
+    {
+      "title": "D类：方法选择错误",
+      "level": 3,
+      "range": [
+        490,
+        495
+      ]
+    },
+    {
+      "title": "E类：完全不会",
+      "level": 3,
+      "range": [
+        496,
+        501
+      ]
+    },
+    {
+      "title": "F类：疑似猜答",
+      "level": 3,
+      "range": [
+        502,
+        511
+      ]
+    },
+    {
+      "title": "八、第一章各节教学脚本",
+      "level": 1,
+      "range": [
+        512,
+        2315
+      ]
+    },
+    {
+      "title": "1.1 电路和电路模型",
+      "level": 2,
+      "range": [
+        514,
+        616
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        516,
+        524
+      ]
+    },
+    {
+      "title": "微步1：实际电路",
+      "level": 3,
+      "range": [
+        525,
+        544
+      ]
+    },
+    {
+      "title": "微步2：电路模型",
+      "level": 3,
+      "range": [
+        545,
+        568
+      ]
+    },
+    {
+      "title": "微步3：元件模型的适用范围",
+      "level": 3,
+      "range": [
+        569,
+        588
+      ]
+    },
+    {
+      "title": "微步4：集总参数思想",
+      "level": 3,
+      "range": [
+        589,
+        610
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        611,
+        616
+      ]
+    },
+    {
+      "title": "1.2 电路变量",
+      "level": 2,
+      "range": [
+        617,
+        857
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        619,
+        630
+      ]
+    },
+    {
+      "title": "微步1：电流",
+      "level": 3,
+      "range": [
+        631,
+        658
+      ]
+    },
+    {
+      "title": "微步2：电压",
+      "level": 3,
+      "range": [
+        659,
+        682
+      ]
+    },
+    {
+      "title": "微步3：参考方向",
+      "level": 3,
+      "range": [
+        683,
+        702
+      ]
+    },
+    {
+      "title": "微步4：关联参考方向",
+      "level": 3,
+      "range": [
+        703,
+        720
+      ]
+    },
+    {
+      "title": "微步5：非关联参考方向",
+      "level": 3,
+      "range": [
+        721,
+        740
+      ]
+    },
+    {
+      "title": "微步6：能量",
+      "level": 3,
+      "range": [
+        741,
+        762
+      ]
+    },
+    {
+      "title": "教材例题路由",
+      "level": 3,
+      "range": [
+        763,
+        849
+      ]
+    },
+    {
+      "title": "例1-1图(a)→图(b)→图(c)分图作答流程",
+      "level": 4,
+      "range": [
+        765,
+        772
+      ]
+    },
+    {
+      "title": "例1-1 图片显示流程（仅此题）",
+      "level": 4,
+      "range": [
+        773,
+        849
+      ]
+    },
+    {
+      "title": "图(a)作答题 `EX-1-1-A`",
+      "level": 5,
+      "range": [
+        794,
+        811
+      ]
+    },
+    {
+      "title": "图(b)作答题 `EX-1-1-B`",
+      "level": 5,
+      "range": [
+        812,
+        829
+      ]
+    },
+    {
+      "title": "图(c)作答题 `EX-1-1-C`",
+      "level": 5,
+      "range": [
+        830,
+        849
+      ]
+    },
+    {
+      "title": "常见错误标签",
+      "level": 3,
+      "range": [
+        850,
+        857
+      ]
+    },
+    {
+      "title": "1.3 电路名词",
+      "level": 2,
+      "range": [
+        858,
+        949
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        860,
+        863
+      ]
+    },
+    {
+      "title": "图片贯穿显示规则",
+      "level": 3,
+      "range": [
+        864,
+        867
+      ]
+    },
+    {
+      "title": "微步1：支路",
+      "level": 3,
+      "range": [
+        868,
+        887
+      ]
+    },
+    {
+      "title": "微步2：节点",
+      "level": 3,
+      "range": [
+        888,
+        907
+      ]
+    },
+    {
+      "title": "微步3：回路和网孔",
+      "level": 3,
+      "range": [
+        908,
+        927
+      ]
+    },
+    {
+      "title": "微步4：端口",
+      "level": 3,
+      "range": [
+        928,
+        949
+      ]
+    },
+    {
+      "title": "1.4 基尔霍夫定律",
+      "level": 2,
+      "range": [
+        950,
+        1156
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        952,
+        960
+      ]
+    },
+    {
+      "title": "微步1：KCL",
+      "level": 3,
+      "range": [
+        961,
+        1006
+      ]
+    },
+    {
+      "title": "微步2：KVL与巡行方向",
+      "level": 3,
+      "range": [
+        1007,
+        1044
+      ]
+    },
+    {
+      "title": "微步3：自检",
+      "level": 3,
+      "range": [
+        1045,
+        1056
+      ]
+    },
+    {
+      "title": "例题",
+      "level": 3,
+      "range": [
+        1057,
+        1148
+      ]
+    },
+    {
+      "title": "例题1：图1-15 KCL的推广",
+      "level": 4,
+      "range": [
+        1059,
+        1103
+      ]
+    },
+    {
+      "title": "例题1教学流程：图1-15 KCL的推广",
+      "level": 5,
+      "range": [
+        1061,
+        1064
+      ]
+    },
+    {
+      "title": "例题图片显示流程",
+      "level": 5,
+      "range": [
+        1065,
+        1103
+      ]
+    },
+    {
+      "title": "例题2：图1-16 一个电路",
+      "level": 4,
+      "range": [
+        1104,
+        1148
+      ]
+    },
+    {
+      "title": "例题2教学流程：图1-16 KVL",
+      "level": 5,
+      "range": [
+        1106,
+        1109
+      ]
+    },
+    {
+      "title": "例题图片显示流程",
+      "level": 5,
+      "range": [
+        1110,
+        1148
+      ]
+    },
+    {
+      "title": "常见错误标签",
+      "level": 3,
+      "range": [
+        1149,
+        1156
+      ]
+    },
+    {
+      "title": "1.5 电阻元件",
+      "level": 2,
+      "range": [
+        1157,
+        1243
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1159,
+        1167
+      ]
+    },
+    {
+      "title": "微步1：欧姆定律",
+      "level": 3,
+      "range": [
+        1168,
+        1179
+      ]
+    },
+    {
+      "title": "微步2：电导",
+      "level": 3,
+      "range": [
+        1180,
+        1193
+      ]
+    },
+    {
+      "title": "微步3：功率",
+      "level": 3,
+      "range": [
+        1194,
+        1211
+      ]
+    },
+    {
+      "title": "微步4：开路和短路",
+      "level": 3,
+      "range": [
+        1212,
+        1243
+      ]
+    },
+    {
+      "title": "1.6节前置：电容、电感所需微积分知识",
+      "level": 2,
+      "range": [
+        1244,
+        1516
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1248,
+        1259
+      ]
+    },
+    {
+      "title": "学习规则",
+      "level": 3,
+      "range": [
+        1260,
+        1265
+      ]
+    },
+    {
+      "title": "知识点1：平均变化率与直线斜率",
+      "level": 3,
+      "range": [
+        1266,
+        1315
+      ]
+    },
+    {
+      "title": "先讲解",
+      "level": 4,
+      "range": [
+        1268,
+        1285
+      ]
+    },
+    {
+      "title": "题目1（原前测题目）",
+      "level": 4,
+      "range": [
+        1286,
+        1304
+      ]
+    },
+    {
+      "title": "题目2（原补学练习）",
+      "level": 4,
+      "range": [
+        1305,
+        1315
+      ]
+    },
+    {
+      "title": "知识点2：导数与瞬时变化率",
+      "level": 3,
+      "range": [
+        1316,
+        1355
+      ]
+    },
+    {
+      "title": "先讲解",
+      "level": 4,
+      "range": [
+        1318,
+        1325
+      ]
+    },
+    {
+      "title": "题目1（原前测题目）",
+      "level": 4,
+      "range": [
+        1326,
+        1344
+      ]
+    },
+    {
+      "title": "题目2（原补学练习）",
+      "level": 4,
+      "range": [
+        1345,
+        1355
+      ]
+    },
+    {
+      "title": "知识点3：分段函数与折点",
+      "level": 3,
+      "range": [
+        1356,
+        1389
+      ]
+    },
+    {
+      "title": "先讲解",
+      "level": 4,
+      "range": [
+        1358,
+        1365
+      ]
+    },
+    {
+      "title": "题目1（原前测题目）",
+      "level": 4,
+      "range": [
+        1366,
+        1378
+      ]
+    },
+    {
+      "title": "题目2（原补学练习）",
+      "level": 4,
+      "range": [
+        1379,
+        1389
+      ]
+    },
+    {
+      "title": "知识点4：定积分与累积量",
+      "level": 3,
+      "range": [
+        1390,
+        1447
+      ]
+    },
+    {
+      "title": "先讲解",
+      "level": 4,
+      "range": [
+        1392,
+        1417
+      ]
+    },
+    {
+      "title": "题目1（原前测题目）",
+      "level": 4,
+      "range": [
+        1418,
+        1436
+      ]
+    },
+    {
+      "title": "题目2（原补学练习）",
+      "level": 4,
+      "range": [
+        1437,
+        1447
+      ]
+    },
+    {
+      "title": "知识点5：初值与积分后的当前值",
+      "level": 3,
+      "range": [
+        1448,
+        1511
+      ]
+    },
+    {
+      "title": "先讲解",
+      "level": 4,
+      "range": [
+        1450,
+        1471
+      ]
+    },
+    {
+      "title": "题目1（原前测题目）",
+      "level": 4,
+      "range": [
+        1472,
+        1500
+      ]
+    },
+    {
+      "title": "题目2（原补学练习）",
+      "level": 4,
+      "range": [
+        1501,
+        1511
+      ]
+    },
+    {
+      "title": "前置模块完成标准",
+      "level": 3,
+      "range": [
+        1512,
+        1516
+      ]
+    },
+    {
+      "title": "1.6 电容元件",
+      "level": 2,
+      "range": [
+        1517,
+        1694
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1519,
+        1528
+      ]
+    },
+    {
+      "title": "微步1：电荷电压关系",
+      "level": 3,
+      "range": [
+        1529,
+        1544
+      ]
+    },
+    {
+      "title": "微步2：电容VCR",
+      "level": 3,
+      "range": [
+        1545,
+        1566
+      ]
+    },
+    {
+      "title": "微步3：积分形式",
+      "level": 3,
+      "range": [
+        1567,
+        1586
+      ]
+    },
+    {
+      "title": "微步4：储能",
+      "level": 3,
+      "range": [
+        1587,
+        1610
+      ]
+    },
+    {
+      "title": "微步5：直流稳态",
+      "level": 3,
+      "range": [
+        1611,
+        1630
+      ]
+    },
+    {
+      "title": "固定四选一检查题（题干与 A-D 选项必须原文显示）",
+      "level": 3,
+      "range": [
+        1631,
+        1644
+      ]
+    },
+    {
+      "title": "教材例题路由",
+      "level": 3,
+      "range": [
+        1645,
+        1686
+      ]
+    },
+    {
+      "title": "例1-2 图片显示测试（仅此题）",
+      "level": 4,
+      "range": [
+        1649,
+        1686
+      ]
+    },
+    {
+      "title": "常见错误标签",
+      "level": 3,
+      "range": [
+        1687,
+        1694
+      ]
+    },
+    {
+      "title": "1.7 电感元件",
+      "level": 2,
+      "range": [
+        1695,
+        1808
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1697,
+        1705
+      ]
+    },
+    {
+      "title": "微步1：电感VCR",
+      "level": 3,
+      "range": [
+        1706,
+        1717
+      ]
+    },
+    {
+      "title": "微步2：积分形式",
+      "level": 3,
+      "range": [
+        1718,
+        1735
+      ]
+    },
+    {
+      "title": "微步3：储能",
+      "level": 3,
+      "range": [
+        1736,
+        1745
+      ]
+    },
+    {
+      "title": "微步4：直流稳态",
+      "level": 3,
+      "range": [
+        1746,
+        1763
+      ]
+    },
+    {
+      "title": "固定四选一检查题（题干与 A-D 选项必须原文显示）",
+      "level": 3,
+      "range": [
+        1764,
+        1779
+      ]
+    },
+    {
+      "title": "教材例题练习",
+      "level": 3,
+      "range": [
+        1780,
+        1800
+      ]
+    },
+    {
+      "title": "常见错误标签",
+      "level": 3,
+      "range": [
+        1801,
+        1808
+      ]
+    },
+    {
+      "title": "1.8 忆阻元件",
+      "level": 2,
+      "range": [
+        1809,
+        1886
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1811,
+        1819
+      ]
+    },
+    {
+      "title": "微步1：四个基本变量",
+      "level": 3,
+      "range": [
+        1820,
+        1840
+      ]
+    },
+    {
+      "title": "微步2：忆阻关系",
+      "level": 3,
+      "range": [
+        1841,
+        1862
+      ]
+    },
+    {
+      "title": "微步3：记忆特性",
+      "level": 3,
+      "range": [
+        1863,
+        1870
+      ]
+    },
+    {
+      "title": "固定四选一检查题（题干与 A-D 选项必须原文显示）",
+      "level": 3,
+      "range": [
+        1871,
+        1886
+      ]
+    },
+    {
+      "title": "1.9 电压源",
+      "level": 2,
+      "range": [
+        1887,
+        1944
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1889,
+        1896
+      ]
+    },
+    {
+      "title": "微步1：理想电压源",
+      "level": 3,
+      "range": [
+        1897,
+        1906
+      ]
+    },
+    {
+      "title": "微步2：理想模型边界",
+      "level": 3,
+      "range": [
+        1907,
+        1914
+      ]
+    },
+    {
+      "title": "微步3：实际电压源",
+      "level": 3,
+      "range": [
+        1915,
+        1926
+      ]
+    },
+    {
+      "title": "微步4：开路电压",
+      "level": 3,
+      "range": [
+        1927,
+        1930
+      ]
+    },
+    {
+      "title": "固定四选一检查题（题干与 A-D 选项必须原文显示）",
+      "level": 3,
+      "range": [
+        1931,
+        1944
+      ]
+    },
+    {
+      "title": "1.10 电流源",
+      "level": 2,
+      "range": [
+        1945,
+        2044
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        1947,
+        1954
+      ]
+    },
+    {
+      "title": "微步1：理想电流源",
+      "level": 3,
+      "range": [
+        1955,
+        1962
+      ]
+    },
+    {
+      "title": "微步2：理想模型边界",
+      "level": 3,
+      "range": [
+        1963,
+        1970
+      ]
+    },
+    {
+      "title": "微步3：实际电流源",
+      "level": 3,
+      "range": [
+        1971,
+        1980
+      ]
+    },
+    {
+      "title": "固定四选一检查题（题干与 A-D 选项必须原文显示）",
+      "level": 3,
+      "range": [
+        1981,
+        1994
+      ]
+    },
+    {
+      "title": "教材例题路由",
+      "level": 3,
+      "range": [
+        1995,
+        2036
+      ]
+    },
+    {
+      "title": "例1-4 图片显示流程",
+      "level": 4,
+      "range": [
+        1999,
+        2036
+      ]
+    },
+    {
+      "title": "常见错误标签",
+      "level": 3,
+      "range": [
+        2037,
+        2044
+      ]
+    },
+    {
+      "title": "1.11 受控源",
+      "level": 2,
+      "range": [
+        2045,
+        2231
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        2047,
+        2055
+      ]
+    },
+    {
+      "title": "1.11全程图片显示规则",
+      "level": 3,
+      "range": [
+        2056,
+        2077
+      ]
+    },
+    {
+      "title": "微步1：受控源的本质",
+      "level": 3,
+      "range": [
+        2078,
+        2085
+      ]
+    },
+    {
+      "title": "微步2：四类受控源",
+      "level": 3,
+      "range": [
+        2086,
+        2096
+      ]
+    },
+    {
+      "title": "微步3：增益单位",
+      "level": 3,
+      "range": [
+        2097,
+        2108
+      ]
+    },
+    {
+      "title": "微步4：控制量方向",
+      "level": 3,
+      "range": [
+        2109,
+        2118
+      ]
+    },
+    {
+      "title": "微步5：受控源功率",
+      "level": 3,
+      "range": [
+        2119,
+        2130
+      ]
+    },
+    {
+      "title": "固定四选一检查题（题干与 A-D 选项必须原文显示）",
+      "level": 3,
+      "range": [
+        2131,
+        2144
+      ]
+    },
+    {
+      "title": "教材例题路由：例1-5",
+      "level": 3,
+      "range": [
+        2145,
+        2183
+      ]
+    },
+    {
+      "title": "例1-5 图片显示流程",
+      "level": 4,
+      "range": [
+        2149,
+        2183
+      ]
+    },
+    {
+      "title": "教材例题路由：例1-6",
+      "level": 3,
+      "range": [
+        2184,
+        2221
+      ]
+    },
+    {
+      "title": "例1-6 图片显示流程",
+      "level": 4,
+      "range": [
+        2188,
+        2221
+      ]
+    },
+    {
+      "title": "常见错误标签",
+      "level": 3,
+      "range": [
+        2222,
+        2231
+      ]
+    },
+    {
+      "title": "1.12 工程应用",
+      "level": 2,
+      "range": [
+        2232,
+        2315
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        2234,
+        2242
+      ]
+    },
+    {
+      "title": "微步1：mAh",
+      "level": 3,
+      "range": [
+        2243,
+        2254
+      ]
+    },
+    {
+      "title": "微步2：Wh",
+      "level": 3,
+      "range": [
+        2255,
+        2266
+      ]
+    },
+    {
+      "title": "微步3：单位换算",
+      "level": 3,
+      "range": [
+        2267,
+        2276
+      ]
+    },
+    {
+      "title": "微步4：标称电压",
+      "level": 3,
+      "range": [
+        2277,
+        2284
+      ]
+    },
+    {
+      "title": "教材例题路由：例1-7",
+      "level": 3,
+      "range": [
+        2285,
+        2306
+      ]
+    },
+    {
+      "title": "常见错误标签",
+      "level": 3,
+      "range": [
+        2307,
+        2315
+      ]
+    },
+    {
+      "title": "九、教材例题统一执行流程",
+      "level": 1,
+      "range": [
+        2316,
+        2387
+      ]
+    },
+    {
+      "title": "第一步：核验资料",
+      "level": 2,
+      "range": [
+        2326,
+        2341
+      ]
+    },
+    {
+      "title": "第二步：只展示题目",
+      "level": 2,
+      "range": [
+        2342,
+        2347
+      ]
+    },
+    {
+      "title": "第三步：首次独立作答",
+      "level": 2,
+      "range": [
+        2348,
+        2353
+      ]
+    },
+    {
+      "title": "第四步：按作答结果处理",
+      "level": 2,
+      "range": [
+        2354,
+        2357
+      ]
+    },
+    {
+      "title": "第五步：内部STEP推理",
+      "level": 2,
+      "range": [
+        2358,
+        2363
+      ]
+    },
+    {
+      "title": "第六步：内部结果检查",
+      "level": 2,
+      "range": [
+        2364,
+        2373
+      ]
+    },
+    {
+      "title": "第七步：记录",
+      "level": 2,
+      "range": [
+        2374,
+        2387
+      ]
+    },
+    {
+      "title": "十一、练习选择顺序",
+      "level": 1,
+      "range": [
+        2388,
+        2407
+      ]
+    },
+    {
+      "title": "十二、掌握度规则",
+      "level": 1,
+      "range": [
+        2408,
+        2440
+      ]
+    },
+    {
+      "title": "十三、学习状态数据（事件溯源 + 云同步就绪）",
+      "level": 1,
+      "range": [
+        2441,
+        2997
+      ]
+    },
+    {
+      "title": "设计原则",
+      "level": 2,
+      "range": [
+        2443,
+        2448
+      ]
+    },
+    {
+      "title": "文件结构",
+      "level": 2,
+      "range": [
+        2449,
+        2462
+      ]
+    },
+    {
+      "title": "学生档案（profile.json）",
+      "level": 2,
+      "range": [
+        2463,
+        2500
+      ]
+    },
+    {
+      "title": "事件日志（events.jsonl）",
+      "level": 2,
+      "range": [
+        2501,
+        2587
+      ]
+    },
+    {
+      "title": "事件通用结构（每条事件占一行）",
+      "level": 3,
+      "range": [
+        2505,
+        2510
+      ]
+    },
+    {
+      "title": "事件类型与 payload",
+      "level": 3,
+      "range": [
+        2511,
+        2526
+      ]
+    },
+    {
+      "title": "`answer_submitted` 事件 payload（核心记录）",
+      "level": 3,
+      "range": [
+        2527,
+        2587
+      ]
+    },
+    {
+      "title": "知识点状态（state.json）—— 由事件聚合计算",
+      "level": 2,
+      "range": [
+        2588,
+        2703
+      ]
+    },
+    {
+      "title": "跨节进入与跳过状态追踪",
+      "level": 3,
+      "range": [
+        2659,
+        2680
+      ]
+    },
+    {
+      "title": "状态计算规则",
+      "level": 3,
+      "range": [
+        2681,
+        2703
+      ]
+    },
+    {
+      "title": "同步元数据（sync_meta.json）",
+      "level": 2,
+      "range": [
+        2704,
+        2721
+      ]
+    },
+    {
+      "title": "云同步上报流程（预留实现，当前默认关闭）",
+      "level": 2,
+      "range": [
+        2722,
+        2836
+      ]
+    },
+    {
+      "title": "1. 同步开关与授权",
+      "level": 3,
+      "range": [
+        2726,
+        2754
+      ]
+    },
+    {
+      "title": "2. 本地待上报队列",
+      "level": 3,
+      "range": [
+        2755,
+        2760
+      ]
+    },
+    {
+      "title": "3. 同步适配器",
+      "level": 3,
+      "range": [
+        2761,
+        2778
+      ]
+    },
+    {
+      "title": "4. 批量上报协议",
+      "level": 3,
+      "range": [
+        2779,
+        2804
+      ]
+    },
+    {
+      "title": "5. 幂等、断点与重试",
+      "level": 3,
+      "range": [
+        2805,
+        2812
+      ]
+    },
+    {
+      "title": "6. 隐私与数据范围",
+      "level": 3,
+      "range": [
+        2813,
+        2821
+      ]
+    },
+    {
+      "title": "7. 多设备与冲突处理",
+      "level": 3,
+      "range": [
+        2822,
+        2825
+      ]
+    },
+    {
+      "title": "8. 当前无服务器时的行为",
+      "level": 3,
+      "range": [
+        2826,
+        2836
+      ]
+    },
+    {
+      "title": "旧版记录一次性迁移",
+      "level": 2,
+      "range": [
+        2837,
+        2851
+      ]
+    },
+    {
+      "title": "事件记录时机",
+      "level": 2,
+      "range": [
+        2852,
+        2876
+      ]
+    },
+    {
+      "title": "事件追加规则",
+      "level": 2,
+      "range": [
+        2877,
+        2891
+      ]
+    },
+    {
+      "title": "文件读取与写入规则",
+      "level": 2,
+      "range": [
+        2892,
+        2922
+      ]
+    },
+    {
+      "title": "读取顺序（学生身份确认后）",
+      "level": 3,
+      "range": [
+        2894,
+        2902
+      ]
+    },
+    {
+      "title": "写入规则",
+      "level": 3,
+      "range": [
+        2903,
+        2909
+      ]
+    },
+    {
+      "title": "错误处理",
+      "level": 3,
+      "range": [
+        2910,
+        2913
+      ]
+    },
+    {
+      "title": "UUID 生成方法",
+      "level": 3,
+      "range": [
+        2914,
+        2922
+      ]
+    },
+    {
+      "title": "学习报告生成",
+      "level": 2,
+      "range": [
+        2923,
+        2987
+      ]
+    },
+    {
+      "title": "返回学生学习进度概览（每次登录自动生成）",
+      "level": 3,
+      "range": [
+        2927,
+        2987
+      ]
+    },
+    {
+      "title": "隐私保护",
+      "level": 2,
+      "range": [
+        2988,
+        2997
+      ]
+    },
+    {
+      "title": "十四、第一章错误标签",
+      "level": 1,
+      "range": [
+        2998,
+        3051
+      ]
+    },
+    {
+      "title": "十五、禁止行为",
+      "level": 1,
+      "range": [
+        3052,
+        3073
+      ]
+    },
+    {
+      "title": "十六、会话结束规则",
+      "level": 1,
+      "range": [
+        3074,
+        3090
+      ]
+    },
+    {
+      "title": "十七、首次回复模板",
+      "level": 1,
+      "range": [
+        3091,
+        3104
+      ]
+    }
+  ],
+  "use_policy": [
+    "Verify source_sha256 before indexed reads; a mismatch is a release/runtime error and must not trigger runtime source or index mutation.",
+    "Use the smallest action-specific source range; never teach from index text.",
+    "Index generation is a release-time operation only; runtime teaching must not write this skill directory.",
+    "For a fixed question, read the full question block from the matching chapter source and copy its A-D options verbatim.",
+    "If mapping, range, or checksum validation fails, stop indexed teaching and locate the matching chapter source by heading."
+  ],
+  "prerequisite_calculus": {
+    "range": [
+      1244,
+      1516
+    ],
+    "knowledge_points": {
+      "知识点1": [
+        1266,
+        1315
+      ],
+      "知识点2": [
+        1316,
+        1355
+      ],
+      "知识点3": [
+        1356,
+        1389
+      ],
+      "知识点4": [
+        1390,
+        1447
+      ],
+      "知识点5": [
+        1448,
+        1511
+      ]
+    }
+  },
+  "diagnostic_items": {
+    "CH01-DIAG-01": [
+      349,
+      364
+    ],
+    "CH01-DIAG-02": [
+      365,
+      380
+    ],
+    "CH01-DIAG-03": [
+      381,
+      396
+    ],
+    "CH01-DIAG-04": [
+      397,
+      414
+    ],
+    "CH01-DIAG-05": [
+      415,
+      450
+    ]
+  },
+  "special_ranges": {
+    "global_rules": [
+      1,
+      68
+    ],
+    "startup_and_intent": [
+      294,
+      326
+    ],
+    "diagnostic_protocol": [
+      327,
+      450
+    ],
+    "error_diagnosis": [
+      451,
+      511
+    ],
+    "example_protocol": [
+      2316,
+      2387
+    ],
+    "exercise_selection": [
+      2388,
+      2407
+    ],
+    "mastery_rules": [
+      2408,
+      2440
+    ],
+    "state_and_logging": [
+      2441,
+      2997
+    ],
+    "error_tags": [
+      2998,
+      3051
+    ],
+    "prohibitions": [
+      3052,
+      3073
+    ],
+    "session_end": [
+      3074,
+      3090
+    ],
+    "first_response": [
+      3091,
+      3104
+    ],
+    "prerequisite_calculus": [
+      1244,
+      1516
+    ]
+  }
+}

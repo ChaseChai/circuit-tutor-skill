@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "kind": "runtime_locator",
+  "derived_from": "chapter_index_02.json",
+  "chapter": 2,
+  "chapter_title": "第二章 电阻电路的基本分析方法",
+  "source": "references/第二章.md",
+  "source_sha256": "c1dfea850ca972545e7e63bdd11461d1e95ee902fa86af4fcc81624205d35d2c",
+  "source_line_count": 1439,
+  "line_numbers_are_1_based_inclusive": true,
+  "capabilities": {
+    "supports_images": true,
+    "supports_textbook_examples": true
+  },
+  "special_ranges": {},
+  "diagnostic_items": {},
+  "prerequisite_calculus": {},
+  "note": "Locator only. Question text, options, answers and teaching facts must be read from the chapter source at the indexed range; full question blocks stay in chapter_index_0N.json for script-side resolution.",
+  "sections": {
+    "2.1": {
+      "title": "图论的初步知识",
+      "range": [
+        22,
+        216
+      ],
+      "microsteps": {
+        "1": [
+          31,
+          68
+        ],
+        "2": [
+          69,
+          106
+        ],
+        "3": [
+          107,
+          146
+        ],
+        "4": [
+          147,
+          180
+        ],
+        "5": [
+          181,
+          212
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/tu2-2.png",
+        "references/textbook_images/tu2-3.png",
+        "references/textbook_images/tu2-4.png",
+        "references/textbook_images/tu2-5.png",
+        "references/textbook_images/tu2-6.png",
+        "references/textbook_images/tu2-7.png",
+        "references/textbook_images/tu2-8.png"
+      ]
+    },
+    "2.2": {
+      "title": "支路电流法",
+      "range": [
+        217,
+        449
+      ],
+      "microsteps": {
+        "1": [
+          225,
+          252
+        ],
+        "2": [
+          253,
+          288
+        ],
+        "3": [
+          289,
+          316
+        ],
+        "4": [
+          317,
+          340
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ch02_2_1.png",
+        "references/textbook_images/ex_2_1.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 2-1：列出图 2-10 所示电路的支路电流方程",
+          "range": [
+            380,
+            449
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            395,
+            449
+          ]
+        }
+      ]
+    },
+    "2.3": {
+      "title": "完备的独立电路变量",
+      "range": [
+        450,
+        544
+      ],
+      "microsteps": {
+        "1": [
+          457,
+          484
+        ],
+        "2": [
+          485,
+          512
+        ],
+        "3": [
+          513,
+          540
+        ]
+      }
+    },
+    "2.4": {
+      "title": "节点电压法",
+      "range": [
+        545,
+        1093
+      ],
+      "microsteps": {
+        "1": [
+          552,
+          583
+        ],
+        "2": [
+          584,
+          611
+        ],
+        "3": [
+          612,
+          639
+        ],
+        "4": [
+          640,
+          663
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ch02_4_1.png",
+        "references/textbook_images/ex_2_2.png",
+        "references/textbook_images/ex_2_3.png",
+        "references/textbook_images/ex_2_4.png",
+        "references/textbook_images/ex_2_5.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 2-2：列出图 2-14(a) 所示电路的节点电压方程",
+          "range": [
+            705,
+            712
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            729,
+            796
+          ]
+        },
+        {
+          "title": "例题 2-3：列出图 2-15 所示电路的节点电压方程",
+          "range": [
+            797,
+            804
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            827,
+            894
+          ]
+        },
+        {
+          "title": "例题 2-4：列出图 2-16 所示电路的节点电压方程",
+          "range": [
+            895,
+            902
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            921,
+            988
+          ]
+        },
+        {
+          "title": "例题 2-5：列出图 2-17 所示电路的节点电压方程",
+          "range": [
+            989,
+            996
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1023,
+            1090
+          ]
+        }
+      ]
+    },
+    "2.5": {
+      "title": "网孔电流法",
+      "range": [
+        1094,
+        1415
+      ],
+      "microsteps": {
+        "1": [
+          1102,
+          1129
+        ],
+        "2": [
+          1130,
+          1153
+        ],
+        "3": [
+          1154,
+          1181
+        ],
+        "4": [
+          1182,
+          1205
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex2_6.png",
+        "references/textbook_images/ex2_7.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 2-6：求图 2-19(a) 所示电路中的支路电流 i1、i2 和 i3",
+          "range": [
+            1206,
+            1213
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1254,
+            1305
+          ]
+        },
+        {
+          "title": "例题 2-7：按指定的网孔绕行方向列出图 2-20(a) 所示电路的网孔电流方程",
+          "range": [
+            1306,
+            1313
+          ]
+        },
+        {
+          "title": "教材例题分步四选一作答题",
+          "range": [
+            1360,
+            1411
+          ]
+        }
+      ]
+    },
+    "2.6": {
+      "title": "回路电流法",
+      "range": [
+        1416,
+        1417
+      ],
+      "microsteps": {}
+    },
+    "2.7": {
+      "title": "运算放大器及其外部特性",
+      "range": [
+        1418,
+        1419
+      ],
+      "microsteps": {}
+    },
+    "2.8": {
+      "title": "含理想运算放大器的电阻电路分析",
+      "range": [
+        1420,
+        1421
+      ],
+      "microsteps": {}
+    },
+    "2.9": {
+      "title": "工程应用：比较器、ADC 与 DAC",
+      "range": [
+        1422,
+        1423
+      ],
+      "microsteps": {}
+    }
+  }
+}

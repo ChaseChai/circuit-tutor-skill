@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "kind": "runtime_locator",
+  "derived_from": "chapter_index_03.json",
+  "chapter": 3,
+  "chapter_title": "第三章 电路的基本定理",
+  "source": "references/第三章.md",
+  "source_sha256": "1ec2f923bf62f4ca7fc3915002da09f1c8193b038440f158f7727e4beab41abb",
+  "source_line_count": 893,
+  "line_numbers_are_1_based_inclusive": true,
+  "capabilities": {
+    "supports_images": true,
+    "supports_textbook_examples": true
+  },
+  "special_ranges": {},
+  "diagnostic_items": {},
+  "prerequisite_calculus": {},
+  "note": "Locator only. Question text, options, answers and teaching facts must be read from the chapter source at the indexed range; full question blocks stay in chapter_index_0N.json for script-side resolution.",
+  "sections": {
+    "3.1": {
+      "title": "齐性定理",
+      "range": [
+        22,
+        140
+      ],
+      "microsteps": {
+        "1": [
+          28,
+          60
+        ],
+        "2": [
+          61,
+          84
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ch03_1_1.png",
+        "references/textbook_images/ex_3_1.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 3-1：梯形电路的齐性定理应用",
+          "range": [
+            85,
+            136
+          ]
+        }
+      ]
+    },
+    "3.2": {
+      "title": "叠加定理",
+      "range": [
+        141,
+        302
+      ],
+      "microsteps": {
+        "1": [
+          147,
+          174
+        ],
+        "2": [
+          175,
+          198
+        ],
+        "3": [
+          199,
+          228
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex_3_2.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 3-3：叠加定理与额定功率约束",
+          "range": [
+            229,
+            298
+          ]
+        }
+      ]
+    },
+    "3.3": {
+      "title": "替代定理",
+      "range": [
+        303,
+        415
+      ],
+      "microsteps": {
+        "1": [
+          309,
+          332
+        ],
+        "2": [
+          333,
+          352
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex_3_3.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 3-4：替代定理与节点电压法",
+          "range": [
+            353,
+            411
+          ]
+        }
+      ]
+    },
+    "3.4": {
+      "title": "戴维南定理和诺顿定理",
+      "range": [
+        416,
+        621
+      ],
+      "microsteps": {
+        "1": [
+          422,
+          489
+        ],
+        "2": [
+          490,
+          555
+        ],
+        "3": [
+          556,
+          597
+        ],
+        "4": [
+          598,
+          617
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ch03_4_1.png",
+        "references/textbook_images/ch03_4_2.png",
+        "references/textbook_images/ch03_4_3.png",
+        "references/textbook_images/ch03_4_4.png"
+      ]
+    },
+    "3.5": {
+      "title": "最大功率传输定理",
+      "range": [
+        622,
+        867
+      ],
+      "microsteps": {
+        "1": [
+          628,
+          659
+        ],
+        "2": [
+          660,
+          863
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex_3_4.png",
+        "references/textbook_images/ex_3_5.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 3-9：图 3-21 最大功率传输条件与最大功率",
+          "range": [
+            680,
+            753
+          ]
+        },
+        {
+          "title": "例题 3-10：图 3-22 含受控源网络的最大功率",
+          "range": [
+            754,
+            863
+          ]
+        }
+      ]
+    },
+    "3.6": {
+      "title": "特勒根定理",
+      "range": [
+        868,
+        869
+      ],
+      "microsteps": {}
+    },
+    "3.7": {
+      "title": "互易定理",
+      "range": [
+        870,
+        871
+      ],
+      "microsteps": {}
+    },
+    "3.8": {
+      "title": "对偶关系",
+      "range": [
+        872,
+        873
+      ],
+      "microsteps": {}
+    },
+    "3.9": {
+      "title": "工程应用：万用表测量",
+      "range": [
+        874,
+        875
+      ],
+      "microsteps": {}
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.5",
+  "visibility": "internal_only",
+  "usage_policy": {
+    "purpose": "仅用于教材例题的内部事实校验、学生作答诊断与提示决策。",
+    "never_reveal_before_attempt": true,
+    "never_quote_or_present_raw_key": true,
+    "require_stepwise_reasoning": true,
+    "do_not_infer_unverified_diagram_details": true
+  },
+  "examples": {
+    "EX-1-1": {
+      "title": "例1-1：判断图1-11所示支路是吸收功率还是提供功率",
+      "source": "《电路分析基础（第四版）》第一章，1.2节，例1-1，图1-11",
+      "verified_from": {"document": "《电路分析基础（第四版）》第1章教材文档", "location": "1.2节，例1-1，图1-11及其后“解”", "verification_method": "依据用户提供的清晰教材截图逐项核对图中参考方向、数值与教材推导后录入"},
+      "conceptual_basis": {"passive_sign_convention": "电流参考方向流入电压正端时采用关联参考方向，功率表达式为 p = ui。", "sign_interpretation": {"p_positive": "元件或支路吸收功率（获得能量）。", "p_negative": "元件或支路提供功率（发出能量）。"}, "source_boundary": "电源元件并非必然提供功率；当其吸收功率时，表示电源处于充电状态。"},
+      "answer_key": {
+        "a": {"diagram_facts": {"element": "电阻 R", "voltage": "u = 3 V", "polarity": "a端为正，b端为负", "current_reference": "i = 1 A，参考方向由a端流入支路", "reference_relation": "关联参考方向"}, "formula": "p = ui = 3 × 1 = 3 W", "power_value": "3 W", "power_sign": "p > 0", "classification": "absorbing", "standard_conclusion": "吸收功率"},
+        "b": {"diagram_facts": {"element": "电压源", "voltage": "u_s = 3 V", "polarity": "上端为正，下端为负", "current_reference": "i = -2 A，参考箭头由a端流入支路", "reference_relation": "关联参考方向；负电流值说明实际电流方向与所设参考方向相反"}, "formula": "p = ui = 3 × (-2) = -6 W", "power_value": "-6 W", "power_sign": "p < 0", "classification": "delivering", "standard_conclusion": "提供功率"},
+        "c": {"diagram_facts": {"element": "电压源", "voltage": "u_s = 2 V", "polarity": "上端为正，下端为负", "current_reference": "i = 1 A，参考方向由a端流入支路", "reference_relation": "关联参考方向"}, "formula": "p = ui = 1 × 2 = 2 W", "power_value": "2 W", "power_sign": "p > 0", "classification": "absorbing_charging", "standard_conclusion": "吸收功率，电源处于充电状态"}
+      }
+    },
+    "CH01-1-4-EX1": {
+      "title": "1.4节例题1：图1-15 KCL的推广",
+      "source": "《电路分析基础（第四版）》第一章，1.4节，图1-15",
+      "verified_from": {"evidence": "clipboard-2026-08-09T06-18-35-004Z-6cc76dba.png", "verification_method": "依据用户提供的清晰教材截图逐项核对图中电流参考方向与教材推导后录入"},
+      "diagram_facts": {"target_nodes": ["c", "d"], "enclosed_surface_boundary_currents": ["i1", "i3", "i4", "i5"], "internal_current": "i6位于闭合面内部，在将节点c、d的KCL方程相加时相消"},
+      "answer_key": {"node_c_kcl": "i6 - i3 - i1 = 0", "node_d_kcl": "i4 - i5 - i6 = 0", "addition": "(i6 - i3 - i1) + (i4 - i5 - i6) = 0", "simplified_enclosed_surface_kcl": "i4 - i5 - i3 - i1 = 0", "equivalent_balance_form": "i4 = i1 + i3 + i5", "standard_explanation": "i6是闭合面内部支路电流，在两个节点方程相加时以相反符号出现并抵消；剩余项恰为穿过闭合面边界的支路电流，因此所得方程就是该闭合面的KCL方程。"},
+      "diagnostic_rules": {"node_c_sign_error": "要求学生依据箭头重新判断i1、i3、i6相对节点c的方向。", "node_d_sign_error": "要求学生依据箭头重新判断i4、i5、i6相对节点d的方向。", "fails_to_cancel_i6": "追问i6是否穿过闭合面边界，以及它在两个节点方程中的符号。", "includes_internal_current_in_final_equation": "提示闭合面KCL只保留穿过边界的电流项。"}
+    },
+    "CH01-1-4-EX2": {
+      "title": "1.4节例题2：图1-16 一个电路",
+      "source": "《电路分析基础（第四版）》第一章，1.4节，图1-16",
+      "verified_from": {"evidence": "clipboard-2026-08-09T06-23-06-096Z-7b352a5d.png", "verification_method": "依据用户提供的清晰教材截图逐项核对回路方向、电压极性与教材KVL方程后录入"},
+      "diagram_facts": {
+        "loop_1_direction": "图示回路1绕行方向",
+        "loop_2_direction": "图示回路2绕行方向",
+        "voltage_polarities": {"u3": "左负右正", "u4": "左正右负", "u5": "左负右正", "u6": "上正下负", "u7": "上正下负", "u8": "上正下负", "u9": "上正下负"}
+      },
+      "answer_key": {
+        "loop_1_kvl": "-u3 + u4 - u5 + u9 - u6 = 0",
+        "loop_1_voltage_drop_equals_rise": "u4 + u9 = u3 + u5 + u6",
+        "loop_2_kvl": "u4 + u8 - u7 = 0",
+        "loop_2_voltage_drop_equals_rise": "u4 + u8 = u7",
+        "sign_basis": "沿所选绕行方向穿越元件时，由负端到正端记为电压升，由正端到负端记为电压降；全程保持同一绕行方向和符号约定。"
+      },
+      "required_reasoning": [
+        "先确认图示回路1和回路2的绕行方向。",
+        "沿回路1逐项判断u3、u4、u5、u9、u6是电压升还是电压降，再列KVL。",
+        "沿回路2逐项判断u4、u8、u7是电压升还是电压降，再列KVL。",
+        "将每个方程分别改写成电压降等于电压升的形式。"
+      ],
+      "diagnostic_rules": {
+        "loop_1_sign_error": "要求学生沿图示回路1逐个复查经过u3、u4、u5、u9、u6时，是由正端到负端还是由负端到正端。",
+        "loop_2_sign_error": "要求学生沿图示回路2逐个复查经过u4、u8、u7时的极性变化。",
+        "omits_shared_voltage_u4": "提示u4同时位于两个回路中，两个方程都应包含该项。",
+        "reverses_traversal_midway": "提醒必须选定一个绕行方向并坚持到底。",
+        "cannot_rearrange": "提示先把所有电压升移到等号一边、所有电压降移到另一边。"
+      },
+      "internal_validation_order": [
+        "核验题图清晰显示且回路箭头、电压极性可辨认。",
+        "要求学生先说明每个回路的绕行方向。",
+        "要求学生分别列写回路1与回路2的KVL方程。",
+        "要求学生分别改写为电压降等于电压升的形式。",
+        "仅在学生完成上述步骤后，以本答案键核验方程、符号与变形。"
+      ]
+    }
+  }
+}

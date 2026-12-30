@@ -1,0 +1,1003 @@
+{
+  "schema_version": 3,
+  "chapter": 3,
+  "chapter_title": "第三章 电路的基本定理",
+  "source": "references/第三章.md",
+  "source_sha256": "1ec2f923bf62f4ca7fc3915002da09f1c8193b038440f158f7727e4beab41abb",
+  "source_line_count": 893,
+  "line_numbers_are_1_based_inclusive": true,
+  "source_is_unique_fact_source": true,
+  "runtime_source_mutation": false,
+  "runtime_index_rebuild": false,
+  "capabilities": {
+    "supports_images": true,
+    "supports_textbook_examples": true
+  },
+  "sections": {
+    "3.1": {
+      "title": "齐性定理",
+      "range": [
+        22,
+        140
+      ],
+      "microsteps": {
+        "1": [
+          28,
+          60
+        ],
+        "2": [
+          61,
+          84
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 71,
+          "range": [
+            71,
+            83
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 95,
+          "range": [
+            95,
+            107
+          ]
+        },
+        {
+          "marker_line": 109,
+          "range": [
+            109,
+            121
+          ]
+        },
+        {
+          "marker_line": 123,
+          "range": [
+            123,
+            135
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 3-1：梯形电路的齐性定理应用",
+          "range": [
+            85,
+            136
+          ]
+        }
+      ],
+      "worked_example_blocks": [
+        {
+          "title": "讲解题：图 3-1 线性分压电路的齐性关系",
+          "range": [
+            48,
+            60
+          ]
+        }
+      ],
+      "image_paths": [
+        "references/textbook_images/ch03_1_1.png",
+        "references/textbook_images/ex_3_1.png"
+      ]
+    },
+    "3.2": {
+      "title": "叠加定理",
+      "range": [
+        141,
+        302
+      ],
+      "microsteps": {
+        "1": [
+          147,
+          174
+        ],
+        "2": [
+          175,
+          198
+        ],
+        "3": [
+          199,
+          228
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 161,
+          "range": [
+            161,
+            173
+          ]
+        },
+        {
+          "marker_line": 185,
+          "range": [
+            185,
+            197
+          ]
+        },
+        {
+          "marker_line": 215,
+          "range": [
+            215,
+            227
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 243,
+          "range": [
+            243,
+            255
+          ]
+        },
+        {
+          "marker_line": 257,
+          "range": [
+            257,
+            269
+          ]
+        },
+        {
+          "marker_line": 271,
+          "range": [
+            271,
+            283
+          ]
+        },
+        {
+          "marker_line": 285,
+          "range": [
+            285,
+            297
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 3-3：叠加定理与额定功率约束",
+          "range": [
+            229,
+            298
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex_3_2.png"
+      ]
+    },
+    "3.3": {
+      "title": "替代定理",
+      "range": [
+        303,
+        415
+      ],
+      "microsteps": {
+        "1": [
+          309,
+          332
+        ],
+        "2": [
+          333,
+          352
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 319,
+          "range": [
+            319,
+            331
+          ]
+        },
+        {
+          "marker_line": 339,
+          "range": [
+            339,
+            351
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 370,
+          "range": [
+            370,
+            382
+          ]
+        },
+        {
+          "marker_line": 384,
+          "range": [
+            384,
+            396
+          ]
+        },
+        {
+          "marker_line": 398,
+          "range": [
+            398,
+            410
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 3-4：替代定理与节点电压法",
+          "range": [
+            353,
+            411
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex_3_3.png"
+      ]
+    },
+    "3.4": {
+      "title": "戴维南定理和诺顿定理",
+      "range": [
+        416,
+        621
+      ],
+      "microsteps": {
+        "1": [
+          422,
+          489
+        ],
+        "2": [
+          490,
+          555
+        ],
+        "3": [
+          556,
+          597
+        ],
+        "4": [
+          598,
+          617
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 604,
+          "range": [
+            604,
+            616
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [
+        {
+          "title": "讲解题 1：图 3-12 例 3-5 的戴维南等效电路",
+          "range": [
+            436,
+            462
+          ]
+        },
+        {
+          "title": "讲解题 2：图 3-13 例 3-6 求 12Ω 电阻电流",
+          "range": [
+            463,
+            489
+          ]
+        },
+        {
+          "title": "讲解题：图 3-16 例 3-7 含受控源网络的戴维南等效",
+          "range": [
+            504,
+            555
+          ]
+        },
+        {
+          "title": "讲解题：图 3-18 例 3-8 的诺顿等效电路",
+          "range": [
+            572,
+            597
+          ]
+        }
+      ],
+      "image_paths": [
+        "references/textbook_images/ch03_4_1.png",
+        "references/textbook_images/ch03_4_2.png",
+        "references/textbook_images/ch03_4_3.png",
+        "references/textbook_images/ch03_4_4.png"
+      ]
+    },
+    "3.5": {
+      "title": "最大功率传输定理",
+      "range": [
+        622,
+        867
+      ],
+      "microsteps": {
+        "1": [
+          628,
+          659
+        ],
+        "2": [
+          660,
+          863
+        ]
+      },
+      "fixed_question_blocks": [
+        {
+          "marker_line": 646,
+          "range": [
+            646,
+            658
+          ]
+        },
+        {
+          "marker_line": 666,
+          "range": [
+            666,
+            678
+          ]
+        }
+      ],
+      "textbook_example_question_blocks": [
+        {
+          "marker_line": 700,
+          "range": [
+            700,
+            712
+          ]
+        },
+        {
+          "marker_line": 718,
+          "range": [
+            718,
+            730
+          ]
+        },
+        {
+          "marker_line": 736,
+          "range": [
+            736,
+            748
+          ]
+        },
+        {
+          "marker_line": 792,
+          "range": [
+            792,
+            804
+          ]
+        },
+        {
+          "marker_line": 810,
+          "range": [
+            810,
+            822
+          ]
+        },
+        {
+          "marker_line": 828,
+          "range": [
+            828,
+            840
+          ]
+        },
+        {
+          "marker_line": 846,
+          "range": [
+            846,
+            858
+          ]
+        }
+      ],
+      "example_blocks": [
+        {
+          "title": "例题 3-9：图 3-21 最大功率传输条件与最大功率",
+          "range": [
+            680,
+            753
+          ]
+        },
+        {
+          "title": "例题 3-10：图 3-22 含受控源网络的最大功率",
+          "range": [
+            754,
+            863
+          ]
+        }
+      ],
+      "worked_example_blocks": [],
+      "image_paths": [
+        "references/textbook_images/ex_3_4.png",
+        "references/textbook_images/ex_3_5.png"
+      ]
+    },
+    "3.6": {
+      "title": "特勒根定理",
+      "range": [
+        868,
+        869
+      ],
+      "microsteps": {},
+      "fixed_question_blocks": [],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "3.7": {
+      "title": "互易定理",
+      "range": [
+        870,
+        871
+      ],
+      "microsteps": {},
+      "fixed_question_blocks": [],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "3.8": {
+      "title": "对偶关系",
+      "range": [
+        872,
+        873
+      ],
+      "microsteps": {},
+      "fixed_question_blocks": [],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    },
+    "3.9": {
+      "title": "工程应用：万用表测量",
+      "range": [
+        874,
+        875
+      ],
+      "microsteps": {},
+      "fixed_question_blocks": [],
+      "textbook_example_question_blocks": [],
+      "example_blocks": [],
+      "worked_example_blocks": [],
+      "image_paths": []
+    }
+  },
+  "heading_outline": [
+    {
+      "title": "《电路分析基础（第四版）》第三章教学提示词",
+      "level": 1,
+      "range": [
+        1,
+        19
+      ]
+    },
+    {
+      "title": "最高准则：完全按本章脚本执行",
+      "level": 2,
+      "range": [
+        3,
+        8
+      ]
+    },
+    {
+      "title": "一、本章学习目标",
+      "level": 2,
+      "range": [
+        9,
+        19
+      ]
+    },
+    {
+      "title": "第三章各节教学脚本",
+      "level": 1,
+      "range": [
+        20,
+        893
+      ]
+    },
+    {
+      "title": "3.1 齐性定理",
+      "level": 2,
+      "range": [
+        22,
+        140
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        24,
+        27
+      ]
+    },
+    {
+      "title": "微步1：齐性定理与比例关系",
+      "level": 3,
+      "range": [
+        28,
+        60
+      ]
+    },
+    {
+      "title": "讲解题：图 3-1 线性分压电路的齐性关系",
+      "level": 4,
+      "range": [
+        48,
+        60
+      ]
+    },
+    {
+      "title": "微步2：齐性定理的应用边界",
+      "level": 3,
+      "range": [
+        61,
+        84
+      ]
+    },
+    {
+      "title": "例题 3-1：梯形电路的齐性定理应用",
+      "level": 3,
+      "range": [
+        85,
+        136
+      ]
+    },
+    {
+      "title": "小问1：用倒推法时，第一步应假设哪个量为便于计算的值？",
+      "level": 5,
+      "range": [
+        95,
+        108
+      ]
+    },
+    {
+      "title": "小问2：由假设 `uo' = 1 V` 倒推得到的输入电压 `us'` 为多少？",
+      "level": 5,
+      "range": [
+        109,
+        122
+      ]
+    },
+    {
+      "title": "小问3：当 `us = 10 V` 时，输出电压 `uo` 约为多少？",
+      "level": 5,
+      "range": [
+        123,
+        136
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        137,
+        140
+      ]
+    },
+    {
+      "title": "3.2 叠加定理",
+      "level": 2,
+      "range": [
+        141,
+        302
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        143,
+        146
+      ]
+    },
+    {
+      "title": "微步1：叠加定理内容与独立源置零",
+      "level": 3,
+      "range": [
+        147,
+        174
+      ]
+    },
+    {
+      "title": "微步2：受控源与分组叠加",
+      "level": 3,
+      "range": [
+        175,
+        198
+      ]
+    },
+    {
+      "title": "微步3：叠加定理不适用于功率",
+      "level": 3,
+      "range": [
+        199,
+        228
+      ]
+    },
+    {
+      "title": "例题 3-3：叠加定理与额定功率约束",
+      "level": 3,
+      "range": [
+        229,
+        298
+      ]
+    },
+    {
+      "title": "小问1：`R1`、`R2` 允许通过的最大电流分别约为多少？",
+      "level": 5,
+      "range": [
+        243,
+        256
+      ]
+    },
+    {
+      "title": "小问2：6 V 电压源单独作用时，`R1`（或 `R2`）中的电流约为多少？",
+      "level": 5,
+      "range": [
+        257,
+        270
+      ]
+    },
+    {
+      "title": "小问3：电流源 `is` 单独作用时，`R2` 中电流 `i2\"` 与 `is` 的关系为？",
+      "level": 5,
+      "range": [
+        271,
+        284
+      ]
+    },
+    {
+      "title": "小问4：综合两个电阻的功率约束，电流源的最大电流值约为多少？",
+      "level": 5,
+      "range": [
+        285,
+        298
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        299,
+        302
+      ]
+    },
+    {
+      "title": "3.3 替代定理",
+      "level": 2,
+      "range": [
+        303,
+        415
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        305,
+        308
+      ]
+    },
+    {
+      "title": "微步1：替代定理内容",
+      "level": 3,
+      "range": [
+        309,
+        332
+      ]
+    },
+    {
+      "title": "微步2：替代定理的限制",
+      "level": 3,
+      "range": [
+        333,
+        352
+      ]
+    },
+    {
+      "title": "例题 3-4：替代定理与节点电压法",
+      "level": 3,
+      "range": [
+        353,
+        411
+      ]
+    },
+    {
+      "title": "小问1：根据替代定理，`4 Ω` 电阻支路应如何替代？",
+      "level": 5,
+      "range": [
+        370,
+        383
+      ]
+    },
+    {
+      "title": "小问2：列写并整理节点电压方程后，可得到下列哪组方程？",
+      "level": 5,
+      "range": [
+        384,
+        397
+      ]
+    },
+    {
+      "title": "小问3：解得节点电压并求电流 `i`，`i` 的值为多少？",
+      "level": 5,
+      "range": [
+        398,
+        411
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        412,
+        415
+      ]
+    },
+    {
+      "title": "3.4 戴维南定理和诺顿定理",
+      "level": 2,
+      "range": [
+        416,
+        621
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        418,
+        421
+      ]
+    },
+    {
+      "title": "微步1：戴维南定理",
+      "level": 3,
+      "range": [
+        422,
+        489
+      ]
+    },
+    {
+      "title": "讲解题 1：图 3-12 例 3-5 的戴维南等效电路",
+      "level": 4,
+      "range": [
+        436,
+        462
+      ]
+    },
+    {
+      "title": "讲解题 2：图 3-13 例 3-6 求 12Ω 电阻电流",
+      "level": 4,
+      "range": [
+        463,
+        489
+      ]
+    },
+    {
+      "title": "微步2：等效电阻的确定",
+      "level": 3,
+      "range": [
+        490,
+        555
+      ]
+    },
+    {
+      "title": "讲解题：图 3-16 例 3-7 含受控源网络的戴维南等效",
+      "level": 4,
+      "range": [
+        504,
+        555
+      ]
+    },
+    {
+      "title": "微步3：诺顿定理与两种等效的转换",
+      "level": 3,
+      "range": [
+        556,
+        597
+      ]
+    },
+    {
+      "title": "讲解题：图 3-18 例 3-8 的诺顿等效电路",
+      "level": 4,
+      "range": [
+        572,
+        597
+      ]
+    },
+    {
+      "title": "微步4：定理的分析用途与边界",
+      "level": 3,
+      "range": [
+        598,
+        617
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        618,
+        621
+      ]
+    },
+    {
+      "title": "3.5 最大功率传输定理",
+      "level": 2,
+      "range": [
+        622,
+        867
+      ]
+    },
+    {
+      "title": "学习目标",
+      "level": 3,
+      "range": [
+        624,
+        627
+      ]
+    },
+    {
+      "title": "微步1：最大功率条件与数值",
+      "level": 3,
+      "range": [
+        628,
+        659
+      ]
+    },
+    {
+      "title": "微步2：效率与适用边界",
+      "level": 3,
+      "range": [
+        660,
+        863
+      ]
+    },
+    {
+      "title": "例题 3-9：图 3-21 最大功率传输条件与最大功率",
+      "level": 4,
+      "range": [
+        680,
+        753
+      ]
+    },
+    {
+      "title": "小问1：经过电源等效变换后，图 3-21(c) 给出的戴维南等效参数为？",
+      "level": 5,
+      "range": [
+        700,
+        717
+      ]
+    },
+    {
+      "title": "小问2：根据最大功率传输定理，负载 `R_L` 获得最大功率的条件是？",
+      "level": 5,
+      "range": [
+        718,
+        735
+      ]
+    },
+    {
+      "title": "小问3：该电路中负载 `R_L` 获得的最大功率为？",
+      "level": 5,
+      "range": [
+        736,
+        753
+      ]
+    },
+    {
+      "title": "例题 3-10：图 3-22 含受控源网络的最大功率",
+      "level": 4,
+      "range": [
+        754,
+        863
+      ]
+    },
+    {
+      "title": "小问1：在图 3-22(b) 中，端口电压 `u` 与电流 `i`、控制量 `i_x` 的关系为？",
+      "level": 5,
+      "range": [
+        792,
+        809
+      ]
+    },
+    {
+      "title": "小问2：控制量 `i_x` 用端口电压 `u` 表示的关系为？",
+      "level": 5,
+      "range": [
+        810,
+        827
+      ]
+    },
+    {
+      "title": "小问3：消去 `i_x` 后，端口 VCR 化为 `u = u_oc - R_eq i` 的形式，其参数为？",
+      "level": 5,
+      "range": [
+        828,
+        845
+      ]
+    },
+    {
+      "title": "小问4：接上负载 `R_L` 后，负载获得的最大功率为？",
+      "level": 5,
+      "range": [
+        846,
+        863
+      ]
+    },
+    {
+      "title": "掌握要求",
+      "level": 3,
+      "range": [
+        864,
+        867
+      ]
+    },
+    {
+      "title": "3.6 特勒根定理",
+      "level": 2,
+      "range": [
+        868,
+        869
+      ]
+    },
+    {
+      "title": "3.7 互易定理",
+      "level": 2,
+      "range": [
+        870,
+        871
+      ]
+    },
+    {
+      "title": "3.8 对偶关系",
+      "level": 2,
+      "range": [
+        872,
+        873
+      ]
+    },
+    {
+      "title": "3.9 工程应用：万用表测量",
+      "level": 2,
+      "range": [
+        874,
+        875
+      ]
+    },
+    {
+      "title": "三、本章错误标签",
+      "level": 2,
+      "range": [
+        876,
+        888
+      ]
+    },
+    {
+      "title": "四、本章掌握度规则",
+      "level": 2,
+      "range": [
+        889,
+        893
+      ]
+    }
+  ],
+  "use_policy": [
+    "Verify source_sha256 before indexed reads; a mismatch is a release/runtime error and must not trigger runtime source or index mutation.",
+    "Use the smallest action-specific source range; never teach from index text.",
+    "Index generation is a release-time operation only; runtime teaching must not write this skill directory.",
+    "For a fixed question, read the full question block from the matching chapter source and copy its A-D options verbatim.",
+    "If mapping, range, or checksum validation fails, stop indexed teaching and locate the matching chapter source by heading."
+  ]
+}

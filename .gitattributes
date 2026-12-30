@@ -1,0 +1,6 @@
+# Keep line endings stable: the index binds to source_sha256, so the bytes of
+# references/*.md must not change between platforms or checkouts.
+* text=auto eol=lf
+
+*.png binary
+*.zip binary

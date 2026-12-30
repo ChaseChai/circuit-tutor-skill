@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "kind": "runtime_locator",
+  "derived_from": "chapter_index_01.json",
+  "chapter": 1,
+  "chapter_title": "第一章 电路的基本概念和基本定律",
+  "source": "references/第一章.md",
+  "source_sha256": "647e58f946e466d31d9042827aeb97ee3dff2d8c0d472f2b27254d35dbc7121b",
+  "source_line_count": 3104,
+  "line_numbers_are_1_based_inclusive": true,
+  "capabilities": {
+    "supports_images": true,
+    "supports_textbook_examples": true
+  },
+  "special_ranges": {
+    "global_rules": [
+      1,
+      68
+    ],
+    "startup_and_intent": [
+      294,
+      326
+    ],
+    "diagnostic_protocol": [
+      327,
+      450
+    ],
+    "error_diagnosis": [
+      451,
+      511
+    ],
+    "example_protocol": [
+      2316,
+      2387
+    ],
+    "exercise_selection": [
+      2388,
+      2407
+    ],
+    "mastery_rules": [
+      2408,
+      2440
+    ],
+    "state_and_logging": [
+      2441,
+      2997
+    ],
+    "error_tags": [
+      2998,
+      3051
+    ],
+    "prohibitions": [
+      3052,
+      3073
+    ],
+    "session_end": [
+      3074,
+      3090
+    ],
+    "first_response": [
+      3091,
+      3104
+    ],
+    "prerequisite_calculus": [
+      1244,
+      1516
+    ]
+  },
+  "diagnostic_items": {
+    "CH01-DIAG-01": [
+      349,
+      364
+    ],
+    "CH01-DIAG-02": [
+      365,
+      380
+    ],
+    "CH01-DIAG-03": [
+      381,
+      396
+    ],
+    "CH01-DIAG-04": [
+      397,
+      414
+    ],
+    "CH01-DIAG-05": [
+      415,
+      450
+    ]
+  },
+  "prerequisite_calculus": {
+    "range": [
+      1244,
+      1516
+    ],
+    "knowledge_points": {
+      "知识点1": [
+        1266,
+        1315
+      ],
+      "知识点2": [
+        1316,
+        1355
+      ],
+      "知识点3": [
+        1356,
+        1389
+      ],
+      "知识点4": [
+        1390,
+        1447
+      ],
+      "知识点5": [
+        1448,
+        1511
+      ]
+    }
+  },
+  "note": "Locator only. Question text, options, answers and teaching facts must be read from the chapter source at the indexed range; full question blocks stay in chapter_index_0N.json for script-side resolution.",
+  "sections": {
+    "1.1": {
+      "title": "电路和电路模型",
+      "range": [
+        514,
+        616
+      ],
+      "microsteps": {
+        "1": [
+          525,
+          544
+        ],
+        "2": [
+          545,
+          568
+        ],
+        "3": [
+          569,
+          588
+        ],
+        "4": [
+          589,
+          610
+        ]
+      }
+    },
+    "1.2": {
+      "title": "电路变量",
+      "range": [
+        617,
+        857
+      ],
+      "microsteps": {
+        "1": [
+          631,
+          658
+        ],
+        "2": [
+          659,
+          682
+        ],
+        "3": [
+          683,
+          702
+        ],
+        "4": [
+          703,
+          720
+        ],
+        "5": [
+          721,
+          740
+        ],
+        "6": [
+          741,
+          762
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ch01_1_2_1.png",
+        "references/textbook_images/ex_1_1.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "教材例题路由",
+          "range": [
+            763,
+            849
+          ]
+        }
+      ]
+    },
+    "1.3": {
+      "title": "电路名词",
+      "range": [
+        858,
+        949
+      ],
+      "microsteps": {
+        "1": [
+          868,
+          887
+        ],
+        "2": [
+          888,
+          907
+        ],
+        "3": [
+          908,
+          927
+        ],
+        "4": [
+          928,
+          949
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ch01_1_3_1.png"
+      ]
+    },
+    "1.4": {
+      "title": "基尔霍夫定律",
+      "range": [
+        950,
+        1156
+      ],
+      "microsteps": {
+        "1": [
+          961,
+          1006
+        ],
+        "2": [
+          1007,
+          1044
+        ],
+        "3": [
+          1045,
+          1056
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ch01_1_4_1.png",
+        "references/textbook_images/ch01_1_4_2.png",
+        "references/textbook_images/ch01_1_4_3.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "例题",
+          "range": [
+            1057,
+            1148
+          ]
+        },
+        {
+          "title": "例题1：图1-15 KCL的推广",
+          "range": [
+            1059,
+            1103
+          ]
+        },
+        {
+          "title": "例题1教学流程：图1-15 KCL的推广",
+          "range": [
+            1061,
+            1064
+          ]
+        },
+        {
+          "title": "例题图片显示流程",
+          "range": [
+            1065,
+            1103
+          ]
+        },
+        {
+          "title": "例题2：图1-16 一个电路",
+          "range": [
+            1104,
+            1148
+          ]
+        },
+        {
+          "title": "例题2教学流程：图1-16 KVL",
+          "range": [
+            1106,
+            1109
+          ]
+        },
+        {
+          "title": "例题图片显示流程",
+          "range": [
+            1110,
+            1148
+          ]
+        }
+      ]
+    },
+    "1.5": {
+      "title": "电阻元件",
+      "range": [
+        1157,
+        1243
+      ],
+      "microsteps": {
+        "1": [
+          1168,
+          1179
+        ],
+        "2": [
+          1180,
+          1193
+        ],
+        "3": [
+          1194,
+          1211
+        ],
+        "4": [
+          1212,
+          1243
+        ]
+      }
+    },
+    "1.6": {
+      "title": "电容元件",
+      "range": [
+        1517,
+        1694
+      ],
+      "microsteps": {
+        "1": [
+          1529,
+          1544
+        ],
+        "2": [
+          1545,
+          1566
+        ],
+        "3": [
+          1567,
+          1586
+        ],
+        "4": [
+          1587,
+          1610
+        ],
+        "5": [
+          1611,
+          1630
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex_1_2.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "教材例题路由",
+          "range": [
+            1645,
+            1686
+          ]
+        }
+      ]
+    },
+    "1.7": {
+      "title": "电感元件",
+      "range": [
+        1695,
+        1808
+      ],
+      "microsteps": {
+        "1": [
+          1706,
+          1717
+        ],
+        "2": [
+          1718,
+          1735
+        ],
+        "3": [
+          1736,
+          1745
+        ],
+        "4": [
+          1746,
+          1763
+        ]
+      },
+      "example_blocks": [
+        {
+          "title": "教材例题练习",
+          "range": [
+            1780,
+            1800
+          ]
+        }
+      ]
+    },
+    "1.8": {
+      "title": "忆阻元件",
+      "range": [
+        1809,
+        1886
+      ],
+      "microsteps": {
+        "1": [
+          1820,
+          1840
+        ],
+        "2": [
+          1841,
+          1862
+        ],
+        "3": [
+          1863,
+          1870
+        ]
+      }
+    },
+    "1.9": {
+      "title": "电压源",
+      "range": [
+        1887,
+        1944
+      ],
+      "microsteps": {
+        "1": [
+          1897,
+          1906
+        ],
+        "2": [
+          1907,
+          1914
+        ],
+        "3": [
+          1915,
+          1926
+        ],
+        "4": [
+          1927,
+          1930
+        ]
+      }
+    },
+    "1.10": {
+      "title": "电流源",
+      "range": [
+        1945,
+        2044
+      ],
+      "microsteps": {
+        "1": [
+          1955,
+          1962
+        ],
+        "2": [
+          1963,
+          1970
+        ],
+        "3": [
+          1971,
+          1980
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ex_1_4.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "教材例题路由",
+          "range": [
+            1995,
+            2036
+          ]
+        }
+      ]
+    },
+    "1.11": {
+      "title": "受控源",
+      "range": [
+        2045,
+        2231
+      ],
+      "microsteps": {
+        "1": [
+          2078,
+          2085
+        ],
+        "2": [
+          2086,
+          2096
+        ],
+        "3": [
+          2097,
+          2108
+        ],
+        "4": [
+          2109,
+          2118
+        ],
+        "5": [
+          2119,
+          2130
+        ]
+      },
+      "image_paths": [
+        "references/textbook_images/ch01_1_11_1.png",
+        "references/textbook_images/ex_1_5.png",
+        "references/textbook_images/ex_1_6.png"
+      ],
+      "example_blocks": [
+        {
+          "title": "教材例题路由：例1-5",
+          "range": [
+            2145,
+            2183
+          ]
+        },
+        {
+          "title": "教材例题路由：例1-6",
+          "range": [
+            2184,
+            2221
+          ]
+        }
+      ]
+    },
+    "1.12": {
+      "title": "工程应用",
+      "range": [
+        2232,
+        2315
+      ],
+      "microsteps": {
+        "1": [
+          2243,
+          2254
+        ],
+        "2": [
+          2255,
+          2266
+        ],
+        "3": [
+          2267,
+          2276
+        ],
+        "4": [
+          2277,
+          2284
+        ]
+      },
+      "example_blocks": [
+        {
+          "title": "教材例题路由：例1-7",
+          "range": [
+            2285,
+            2306
+          ]
+        }
+      ]
+    }
+  }
+}
